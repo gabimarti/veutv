@@ -5,16 +5,24 @@ cuidadora. Quien ve la televisión no necesita entrar nunca en la configuración
 
 ## 1. Entrar en la configuración
 
-1. En la pantalla de canales, **mantenga pulsado** el botón «Configuración» unos 2
-   segundos. Mientras lo mantiene, el botón se va rellenando. Un toque normal no hace nada.
+1. En la pantalla de canales, **mantenga pulsado** el botón «Configuración» 1 segundo (se
+   puede cambiar, ver el apartado 5). Mientras lo mantiene, el botón se va rellenando. Un
+   toque normal no hace nada.
 2. Aparece la frase «Para entrar en la configuración, pulse el número N» con tres números.
    Pulse el número que se pide. Si se equivoca, aparece otra pregunta; si se equivoca tres
-   veces seguidas, se vuelve a los canales.
+   veces seguidas, se vuelve a los canales. Esta pregunta se puede desactivar (apartado 5).
+3. Elija la parte que quiere cambiar: **Canales**, **Funcionamiento** o **Idioma y
+   catálogo**. **Acerca de** muestra la versión de la aplicación (con su número de
+   compilación), el contacto y el enlace para apoyar el proyecto en Ko-fi; está aquí y no
+   en la ayuda para que la persona usuaria no salga de la aplicación por accidente. «Volver
+   a los canales» regresa a la pantalla principal.
 
-Esto no es una contraseña: solo evita que se entre por accidente.
+La pregunta no es una contraseña: solo evita que se entre por accidente.
 
 <p>
   <img src="img/tablet-confirmacion-v.png" alt="Pregunta para entrar en la configuración: «Para entrar en la configuración, pulse el número N», con tres botones de colores con números y el botón Volver." width="320">
+  <img src="img/tablet-configuracion-v.png" alt="Configuración: el botón Volver a los canales y los botones Canales, Funcionamiento, Idioma y catálogo y Acerca de." width="320">
+  <img src="img/tablet-acerca-v.png" alt="Acerca de: la versión y el número de compilación, una frase sobre VeuTV, el autor, el contacto y los botones Escribir un correo, Página del autor e Invítame a un café en Ko-fi." width="320">
 </p>
 
 > Las capturas de este manual son de una configuración de ejemplo en una tablet, con
@@ -22,7 +30,9 @@ Esto no es una contraseña: solo evita que se entre por accidente.
 
 ## 2. La lista de canales
 
-- Arriba, «Volver a los canales» regresa a la pantalla principal.
+En **Canales**:
+
+- Arriba, «Volver» regresa a la elección de la parte de la configuración.
 - Cada canal aparece como un botón con su color. **Tóquelo para cambiarlo.**
 - Junto a cada canal (debajo, en un teléfono), las **flechas** lo suben o lo bajan una
   posición y la **papelera** lo elimina, después de preguntar. El orden de esta lista es el
@@ -30,12 +40,15 @@ Esto no es una contraseña: solo evita que se entre por accidente.
 - «Buscar» (en el catálogo) y «Añadir» (a mano) añaden un canal (ver los apartados 3 y 4).
   Se pueden tener hasta **12 canales**; se recomiendan al menos 3. Con 12, para añadir otro
   hay que eliminar uno.
-- Después, el **idioma**: «Castellano» o «Català». El elegido aparece marcado.
-- Al final, **Catálogo**: si se muestran u ocultan (por defecto) los canales del catálogo
-  que no se pueden ver en VeuTV.
+
+En **Idioma y catálogo**:
+
+- El **idioma**: «Castellano» o «Català». El elegido aparece marcado.
+- **Catálogo**: si se muestran u ocultan (por defecto) los canales del catálogo que no se
+  pueden ver en VeuTV.
 
 <p>
-  <img src="img/tablet-configuracion-v.png" alt="Configuración: el botón Volver a los canales, el título Canales: 4 de 12, la lista de canales con flechas y papelera, los botones Buscar y Añadir y el apartado Idioma." width="320">
+  <img src="img/tablet-config-canales-v.png" alt="Canales de la configuración: el botón Volver, el título Canales: 4 de 12, la lista de canales con flechas y papelera, y los botones Buscar y Añadir." width="320">
 </p>
 
 ## 3. Añadir un canal desde el catálogo
@@ -52,7 +65,7 @@ Esto no es una contraseña: solo evita que se entre por accidente.
 
 <p>
   <img src="img/tablet-catalogo-v.png" alt="Catálogo de canales: la fecha de la copia, el botón Buscar actualizaciones, el desplegable Categoría o zona, el campo Buscar un canal y la lista de canales; los que ya están añadidos aparecen en verde claro." width="320">
-  <img src="img/tablet-formulario-v.png" alt="Formulario de un canal nuevo, relleno desde el catálogo: nombre, dirección de la emisión, direcciones alternativas, logotipo, posición, color y el botón Probar el canal." width="320">
+  <img src="img/tablet-formulario-v.png" alt="Formulario de un canal nuevo, relleno desde el catálogo: nombre, dirección de la emisión, direcciones alternativas, logotipo, posición, color e identificación del reproductor." width="320">
 </p>
 
 **Buscar actualizaciones** comprueba si TDTChannels ha cambiado la lista (canales nuevos o
@@ -93,6 +106,7 @@ El formulario tiene estos campos:
 | Dirección del logotipo | No | Una imagen PNG, JPEG o WebP. Se descarga al guardar y se guarda en el dispositivo. |
 | Posición en la lista | Sí | Dónde aparece el botón. Al añadir, se propone el final. Si elige una posición ocupada, ese canal y los siguientes bajan una posición. |
 | Color | Sí | Uno de los 12 colores, en una lista desplegable. Junto a cada color se indica qué canal lo usa: conviene que cada canal tenga uno distinto. |
+| Identificación del reproductor (User-Agent) | No | Solo si la emisión no se ve sin ella. «Ninguna» (la normal), «Navegador Chrome en Windows», «Chrome con Chromecast» (las dos que usa TDTChannels) u «Otra», para escribirla. Si se cambia, se aplica a todas las direcciones del canal. Los canales del catálogo ya la traen puesta. |
 
 - **Probar el canal** abre la reproducción tal como la verá la persona usuaria. Al pulsar
   «Salir» (o Atrás) vuelve al formulario con todo lo escrito.
@@ -109,27 +123,59 @@ aplicación vuelve a intentarlo cada vez que se abre.
 > **Importante:** VeuTV no comprueba si una dirección es legítima. Añada solo emisiones
 > públicas de las propias cadenas o que tenga derecho a ver.
 
-## 5. Uso diario (para explicárselo a la persona usuaria)
+## 5. Funcionamiento
+
+Ajustes para adaptar la aplicación a la persona que la usa. Cada cambio se guarda al
+momento; no hay que pulsar «Guardar».
+
+<p>
+  <img src="img/tablet-funcionamiento-v.png" alt="Funcionamiento: la pregunta Pedir un número para entrar en la configuración con Sí y No, los tiempos de Configuración, Salir y Ayuda con los botones menos y más, y el apartado Reproducción." width="320">
+</p>
+
+| Ajuste | Por defecto | Qué hace |
+|---|---|---|
+| Pedir un número para entrar en la configuración | Sí | Con «No», tras mantener pulsado «Configuración» se entra directamente. |
+| Tiempo para mantener pulsado «Configuración» | 1 segundo | De 0,5 a 5 segundos, en pasos de una décima, con «−» y «+». Si los mantiene pulsados, el valor avanza solo. |
+| Tiempo para mantener pulsado «Salir» (cerrar la aplicación) | 2 segundos | Igual que el anterior. |
+| Tiempo para mantener pulsado «Ayuda» | Medio segundo | Igual que el anterior. Evita que un toque sin querer abra la ayuda. |
+| Mostrar el volumen en grande al subirlo o bajarlo | No | Con «Sí», al cambiar el volumen (con «−» y «+» o con los botones del aparato) aparece unos segundos el nivel en porcentaje, sobre la imagen. |
+| Mostrar el programa que se emite al poner un canal | Sí | Al empezar a verse la imagen, aparecen unos segundos abajo el título del programa y su horario. Usa la guía de programación de TDTChannels, que se descarga como mucho una vez al día. Solo funciona con canales añadidos desde el catálogo y que tengan guía. |
+| En horizontal, ocultar los botones y ampliar la imagen | 10 segundos | Tiempo sin tocar la pantalla tras el que la imagen ocupa toda la pantalla: de 3 a 60 segundos, de uno en uno, o «Nunca», que deja los botones siempre a la vista. En vertical no se ocultan nunca. |
+| Esquina del botón redondo | Arriba a la izquierda | Dónde aparece el botón con la «M» que vuelve a mostrar los botones. El altavoz tachado (sin sonido) sale en la otra esquina del mismo borde. |
+| Color del botón redondo | Rojo | Rojo, amarillo, verde, azul o blanco. |
+
+Con TalkBack activado, los botones no se ocultan nunca.
+
+La primera vez que la imagen se amplía, Android puede mostrar un aviso propio sobre la
+pantalla completa («Para salir, desliza…»). Ciérrelo una vez y no vuelve a salir.
+
+La **ayuda** de la aplicación muestra los tiempos elegidos y, si la imagen se amplía, explica
+el botón redondo.
+
+## 6. Uso diario (para explicárselo a la persona usuaria)
 
 El [manual de uso](MANUAL-USO.md) lo explica con capturas y se puede imprimir. En resumen:
 
 - Al abrir la aplicación aparecen los canales. **Un toque** en un canal lo pone.
 - Mientras se ve un canal:
   - «Silenciar» quita el sonido y el botón pasa a decir «Activar sonido»;
-  - «+» y «−» suben y bajan el volumen; también los botones de volumen del dispositivo;
+  - «−» y «+» bajan y suben el volumen; también los botones de volumen del dispositivo;
   - «Salir» vuelve a los canales. El botón Atrás del dispositivo hace lo mismo.
+  - En horizontal, los botones se ocultan tras un rato sin tocar la pantalla; el botón
+    redondo de color los vuelve a mostrar (apartado 5).
 - Si un canal no se puede ver, aparece «No se puede ver este canal» y el botón
   «Reintentar».
-- Para cerrar la aplicación, mantenga pulsado «Salir» en la pantalla de canales (1
-  segundo).
+- Para cerrar la aplicación, mantenga pulsado «Salir» en la pantalla de canales (2
+  segundos, o el tiempo elegido en el apartado 5).
 - El botón **«Ayuda»** (con un interrogante) muestra este resumen en la propia aplicación,
   con frases cortas y letra grande.
 
-## 6. Problemas frecuentes
+## 7. Problemas frecuentes
 
 | Problema | Qué hacer |
 |---|---|
 | «No se puede ver este canal» | Compruebe la conexión a internet. Pruebe el canal desde la configuración. Algunas emisiones solo se ven desde una zona geográfica o han cambiado de dirección: busque la dirección actual en la web oficial de la cadena. |
 | El canal no tiene logotipo | Revise la dirección del logotipo. Debe ser una imagen PNG, JPEG o WebP (no SVG) de menos de 1 MB. |
-| Los textos salen en otro idioma | Elija el idioma en la configuración. En Android 13 o superior también se puede elegir en los ajustes de Android, en el apartado de idioma de la aplicación. |
+| En horizontal desaparecen los botones | Es la imagen ampliada: toque el botón redondo de color. Para que no pase, elija «Nunca» en Funcionamiento (apartado 5). |
+| Los textos salen en otro idioma | Elija el idioma en «Idioma y catálogo». En Android 13 o superior también se puede elegir en los ajustes de Android, en el apartado de idioma de la aplicación. |
 | La pantalla de canales no gira | Respeta el bloqueo de rotación de Android: desactívelo si quiere usarla en horizontal. La reproducción gira siempre. |

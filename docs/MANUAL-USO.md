@@ -27,8 +27,8 @@ Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres
 
 | Botón | Para qué sirve |
 |---|---|
-| **Salir** | Cierra la aplicación. Hay que **mantenerlo pulsado** hasta que se llene (1 segundo). |
-| **Ayuda** | Muestra un resumen de este manual con letra grande. |
+| **Salir** | Cierra la aplicación. Hay que **mantenerlo pulsado** hasta que se llene (2 segundos, salvo que quien le ayuda haya cambiado el tiempo). |
+| **Ayuda** | Muestra un resumen de este manual con letra grande. Hay que **mantenerlo pulsado** un momento, hasta que se llene (medio segundo, salvo que quien le ayuda haya cambiado el tiempo). |
 | **Configuración** | Es para quien le ayuda. Con un toque normal no hace nada. |
 
 <p>
@@ -37,23 +37,26 @@ Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres
 
 ## 3. Mientras ve un canal
 
-Los botones están **siempre a la vista**. No desaparecen nunca.
+Con el aparato en vertical, los botones están **siempre a la vista**. En horizontal se
+ocultan solos al cabo de un rato (ver más abajo).
 
 <p>
-  <img src="img/tablet-reproduccion-v.png" alt="Un canal en una tablet en vertical: la imagen arriba y, debajo, los botones más, menos, Silenciar y Salir." width="320">
+  <img src="img/tablet-reproduccion-v.png" alt="Un canal en una tablet en vertical: la imagen arriba y, debajo, los botones menos, más, Silenciar y Salir." width="320">
   <img src="img/phone-reproduccion-v.png" alt="Un canal en un teléfono en vertical, con los mismos botones." width="186">
 </p>
 
 | Botón | Qué hace |
 |---|---|
-| **+** | Sube el volumen. |
-| **−** | Baja el volumen. |
+| **−** (a la izquierda) | Baja el volumen. |
+| **+** (a la derecha) | Sube el volumen. |
 | **Silenciar** | Quita el sonido. El botón pasa a decir **«Activar sonido»**: tóquelo para volver a oírlo. |
 | **Salir** | Vuelve a los canales. |
 
 - También se puede subir y bajar el volumen con los **botones del lateral** del aparato.
 - El botón **Atrás** del aparato hace lo mismo que «Salir».
 - Mientras se ve un canal, la pantalla no se apaga.
+- Al poner algunos canales, abajo aparece unos segundos **el nombre del programa** que se
+  está emitiendo y su horario. Después desaparece solo.
 
 **Para ver la imagen más grande, gire el aparato.** La imagen se pone en horizontal y los
 botones pasan a la derecha. Gira aunque esté activado el bloqueo de rotación.
@@ -64,6 +67,22 @@ botones pasan a la derecha. Gira aunque esté activado el bloqueo de rotación.
 <p>
   <img src="img/phone-reproduccion-h.png" alt="Un canal en un teléfono en horizontal, con los botones a la derecha." width="500">
 </p>
+
+En horizontal, si no se toca la pantalla durante **10 segundos**, los botones se ocultan y
+la imagen ocupa **toda la pantalla**. En una esquina queda un pequeño **botón redondo de
+color con una «M»** (rojo, arriba a la izquierda, si no se ha cambiado). **Tóquelo y los
+botones vuelven a aparecer.** Si no se toca nada, se vuelven a ocultar al cabo del mismo
+tiempo.
+
+<p>
+  <img src="img/tablet-ampliada-h.png" alt="La imagen ampliada en una tablet en horizontal: ocupa toda la pantalla y solo queda, arriba a la izquierda, un botón redondo rojo con una M." width="500">
+</p>
+
+Si ha quitado el sonido, en una esquina de la imagen se ve un **altavoz tachado**. Para
+volver a oír, toque «Activar sonido» o suba el volumen.
+
+Quien le ayuda puede cambiar ese tiempo, la esquina y el color del botón redondo, o hacer
+que los botones no se oculten nunca.
 
 ## 4. Cambiar de canal
 
@@ -80,7 +99,7 @@ Aparece el mensaje **«No se puede ver este canal.»** con el botón **Reintenta
 
 ## 6. La ayuda
 
-El botón **Ayuda** muestra este resumen en la propia aplicación. Para volver a los canales,
+El botón **Ayuda** (manténgalo pulsado un momento) muestra este resumen en la propia aplicación. Para volver a los canales,
 toque **Volver**.
 
 <p>
@@ -90,4 +109,4 @@ toque **Volver**.
 ## 7. Cerrar VeuTV
 
 En la pantalla de canales, **mantenga pulsado «Salir»** hasta que el botón se llene
-(1 segundo). También puede volver a la pantalla de inicio con el botón de inicio del aparato.
+(2 segundos, salvo que quien le ayuda haya cambiado el tiempo). También puede volver a la pantalla de inicio con el botón de inicio del aparato.
