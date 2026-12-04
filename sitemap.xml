@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Páginas de la web para los buscadores. Al añadir una página o un idioma, añadir aquí
+     su URL. Los enlaces entre idiomas van en cada página (hreflang). La raíz /veutv/ no se
+     incluye: solo redirige al idioma del navegador. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://gabimarti.github.io/veutv/es/</loc></url>
+  <url><loc>https://gabimarti.github.io/veutv/ca/</loc></url>
+  <url><loc>https://gabimarti.github.io/veutv/es/privacidad.html</loc></url>
+  <url><loc>https://gabimarti.github.io/veutv/ca/privacitat.html</loc></url>
+</urlset>
