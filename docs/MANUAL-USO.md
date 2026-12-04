@@ -1,5 +1,7 @@
 # Manual de uso de VeuTV
 
+*[Versió en català](ca/MANUAL-US.md)*
+
 Este manual explica cómo se usa VeuTV cada día. Está pensado para leerlo con la persona que
 ve la televisión o para imprimirlo. La configuración de los canales se explica en el
 [manual para quien configura](MANUAL-CUIDADOR.md).
@@ -110,3 +112,29 @@ toque **Volver**.
 
 En la pantalla de canales, **mantenga pulsado «Salir»** hasta que el botón se llene
 (2 segundos, salvo que quien le ayuda haya cambiado el tiempo). También puede volver a la pantalla de inicio con el botón de inicio del aparato.
+
+## 8. Si toca un botón sin querer
+
+VeuTV está preparada para que un toque sin querer no haga nada grave:
+
+- **Salir**, **Ayuda** y **Configuración** solo funcionan si se **mantienen pulsados** un
+  rato. Mientras se mantienen, el botón se va llenando de color. Si se levanta el dedo antes,
+  no pasa nada.
+- Para entrar en la **configuración**, además, se pide **pulsar un número**. Si se acierta
+  por casualidad, basta con tocar «Volver».
+- Si se toca **dos veces seguidas** (por ejemplo, por un temblor), el segundo toque no
+  cuenta: no se puede poner un canal y quitarlo con el mismo gesto.
+- Mientras se ve un canal, el botón **Atrás** del aparato solo vuelve a los canales.
+
+Si le cuesta mantener pulsados los botones, o si se abren sin querer, quien le ayuda puede
+cambiar los tiempos en la configuración.
+
+## 9. Gratuita y privada
+
+- VeuTV es **gratuita**: no tiene compras, suscripciones ni anuncios.
+- **No hace falta ninguna cuenta** ni registrarse.
+- **No recoge datos**: no tiene analíticas ni rastreadores, y el autor no recibe ninguna
+  información de cómo se usa.
+- Los canales y los ajustes se guardan **solo en el aparato**.
+
+Más detalles en la [política de privacidad](https://gabimarti.github.io/veutv/es/privacidad.html).

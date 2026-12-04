@@ -1,5 +1,7 @@
 # Manual para quien configura VeuTV
 
+*[Versió en català](ca/MANUAL-CUIDADOR.md)*
+
 Este manual es para la persona que prepara la aplicación: un familiar o una persona
 cuidadora. Quien ve la televisión no necesita entrar nunca en la configuración.
 
@@ -152,7 +154,23 @@ pantalla completa («Para salir, desliza…»). Ciérrelo una vez y no vuelve a 
 La **ayuda** de la aplicación muestra los tiempos elegidos y, si la imagen se amplía, explica
 el botón redondo.
 
-## 6. Uso diario (para explicárselo a la persona usuaria)
+## 6. Medidas contra los toques sin querer
+
+Muchas personas mayores tocan la pantalla sin querer, con temblores o con más de un dedo.
+VeuTV tiene estas protecciones:
+
+| Protección | Cómo funciona | Se puede ajustar |
+|---|---|---|
+| **Mantener pulsado** «Configuración», «Salir» y «Ayuda» | Un toque normal no hace nada. Mientras se mantiene pulsado, el botón se llena de color; si se levanta el dedo antes de que se llene, no pasa nada. | Sí: el tiempo de cada botón, de 0,5 a 5 segundos (apartado 5). |
+| **Pregunta del número** | Para entrar en la configuración hay que pulsar el número que se pide entre tres. Tres fallos seguidos vuelven a los canales. | Sí: se puede desactivar (apartado 5). |
+| **Toques repetidos** | Después de poner un canal, salir de él, silenciar, reintentar o abrir la ayuda, durante un segundo no se tiene en cuenta ningún otro toque. Así, un temblor o un doble toque no pone un canal y lo quita con el mismo gesto. | No. |
+| **Botón Atrás** | Mientras se ve un canal, hace lo mismo que «Salir»: vuelve a los canales. En la configuración vuelve a la pantalla anterior. | No. |
+| **Configuración aparte** | La persona usuaria no ve ningún menú: «Acerca de», los enlaces externos y los ajustes están en la configuración. | No. |
+
+Si la persona tiene dificultades para mantener pulsado un botón, reduzca el tiempo. Si abre
+la configuración o cierra la aplicación sin querer, auméntelo.
+
+## 7. Uso diario (para explicárselo a la persona usuaria)
 
 El [manual de uso](MANUAL-USO.md) lo explica con capturas y se puede imprimir. En resumen:
 
@@ -170,7 +188,23 @@ El [manual de uso](MANUAL-USO.md) lo explica con capturas y se puede imprimir. E
 - El botón **«Ayuda»** (con un interrogante) muestra este resumen en la propia aplicación,
   con frases cortas y letra grande.
 
-## 7. Problemas frecuentes
+## 8. Gratuita y privada
+
+- **Gratuita:** sin compras, suscripciones ni anuncios. Si le resulta útil, puede apoyar el
+  proyecto desde «Acerca de», de forma voluntaria.
+- **Sin cuenta:** no hace falta registrarse ni iniciar sesión.
+- **Sin recoger datos:** no tiene analíticas, rastreadores ni informes automáticos de
+  errores. El autor no recibe ninguna información de cómo se usa.
+- **Todo en el aparato:** los canales, los ajustes y la copia del catálogo se guardan solo en
+  el dispositivo, y se borran al desinstalar la aplicación.
+- **Solo el permiso de internet:** no accede a la ubicación, los contactos, la cámara, el
+  micrófono ni los archivos.
+- Solo se conecta a los servidores de las emisiones y de los logotipos configurados, y a
+  TDTChannels para el catálogo y la guía de programación.
+
+Más detalles en la [política de privacidad](https://gabimarti.github.io/veutv/es/privacidad.html).
+
+## 9. Problemas frecuentes
 
 | Problema | Qué hacer |
 |---|---|
