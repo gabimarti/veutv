@@ -2,18 +2,18 @@
 
 *[Versió en català](ca/MANUAL-CUIDADOR.md)*
 
-Este manual es para la persona que prepara la aplicación: un familiar o una persona
-cuidadora. Quien ve la televisión no necesita entrar nunca en la configuración.
+Este manual es para ti si preparas la aplicación para otra persona: un familiar o alguien a
+quien cuidas. Quien ve la televisión no necesita entrar nunca en la configuración.
 
 ## 1. Entrar en la configuración
 
-1. En la pantalla de canales, **mantenga pulsado** el botón «Configuración» 1 segundo (se
-   puede cambiar, ver el apartado 5). Mientras lo mantiene, el botón se va rellenando. Un
+1. En la pantalla de canales, **mantén pulsado** el botón «Configuración» 1 segundo (se
+   puede cambiar, mira el apartado 5). Mientras lo mantienes, el botón se va rellenando. Un
    toque normal no hace nada.
 2. Aparece la frase «Para entrar en la configuración, pulse el número N» con tres números.
-   Pulse el número que se pide. Si se equivoca, aparece otra pregunta; si se equivoca tres
+   Pulsa el número que se pide. Si te equivocas, aparece otra pregunta; si te equivocas tres
    veces seguidas, se vuelve a los canales. Esta pregunta se puede desactivar (apartado 5).
-3. Elija la parte que quiere cambiar: **Canales**, **Funcionamiento** o **Idioma y
+3. Elige la parte que quieres cambiar: **Canales**, **Funcionamiento** o **Idioma y
    catálogo**. **Acerca de** muestra la versión de la aplicación (con su número de
    compilación), el contacto y el enlace para apoyar el proyecto en Ko-fi; está aquí y no
    en la ayuda para que la persona usuaria no salga de la aplicación por accidente. «Volver
@@ -35,13 +35,13 @@ La pregunta no es una contraseña: solo evita que se entre por accidente.
 En **Canales**:
 
 - Arriba, «Volver» regresa a la elección de la parte de la configuración.
-- Cada canal aparece como un botón con su color. **Tóquelo para cambiarlo.**
+- Cada canal aparece como un botón con su color. **Tócalo para cambiarlo.**
 - Junto a cada canal (debajo, en un teléfono), las **flechas** lo suben o lo bajan una
   posición y la **papelera** lo elimina, después de preguntar. El orden de esta lista es el
   orden de los botones en la pantalla principal (de izquierda a derecha y de arriba abajo).
-- «Buscar» (en el catálogo) y «Añadir» (a mano) añaden un canal (ver los apartados 3 y 4).
-  Se pueden tener hasta **12 canales**; se recomiendan al menos 3. Con 12, para añadir otro
-  hay que eliminar uno.
+- «Buscar» (en el catálogo) y «Añadir» (a mano) añaden un canal (mira los apartados 3 y 4).
+  Puedes tener hasta **12 canales**; te recomiendo al menos 3. Con 12, para añadir otro
+  tienes que eliminar uno.
 
 En **Idioma y catálogo**:
 
@@ -55,14 +55,14 @@ En **Idioma y catálogo**:
 
 ## 3. Añadir un canal desde el catálogo
 
-1. Pulse «Buscar». La primera vez se descarga la lista de canales de
+1. Pulsa «Buscar». La primera vez se descarga la lista de canales de
    [TDTChannels](https://www.tdtchannels.com/), que tarda unos segundos, y se guarda una
    copia en el dispositivo. Las veces siguientes se usa esa copia, también sin internet;
    se indica de qué día es.
-2. Escriba parte del nombre en «Buscar un canal» (no hace falta poner tildes) o desplácese
-   por la lista. También se puede buscar por zona, por ejemplo «Cataluña».
-3. Toque el canal. Se abre el formulario ya relleno: revíselo, elija la posición y el
-   color, pulse «Probar el canal» y después «Añadir». El canal no se añade hasta pulsar
+2. Escribe parte del nombre en «Buscar un canal» (no hace falta poner tildes) o desplázate
+   por la lista. También puedes buscar por zona, por ejemplo «Cataluña».
+3. Toca el canal. Se abre el formulario ya relleno: revísalo, elige la posición y el color,
+   pulsa «Probar el canal» y después «Añadir». El canal no se añade hasta que pulsas
    «Añadir».
 
 <p>
@@ -72,28 +72,28 @@ En **Idioma y catálogo**:
 
 **Buscar actualizaciones** comprueba si TDTChannels ha cambiado la lista (canales nuevos o
 direcciones nuevas) y, solo si es así, descarga la nueva y dice cuántos canales nuevos
-hay. Los canales que ya tiene añadidos no cambian.
+hay. Los canales que ya tienes añadidos no cambian.
 
-Para acotar la lista, elija una **categoría o zona** en el desplegable (por ejemplo
+Para acotar la lista, elige una **categoría o zona** en el desplegable (por ejemplo
 «Generalistas», «Informativos» o «Cataluña»); entre paréntesis, cuántos canales tiene.
 
 En la lista:
 
-- Los canales que ya tiene aparecen en **verde claro** con «Ya está en sus canales»; se
-  pueden añadir igualmente. Los demás, en gris oscuro.
+- Los canales que ya tienes aparecen en **verde claro** con «Ya está en sus canales»; puedes
+  añadirlos igualmente. Los demás, en gris oscuro.
 - «No se puede ver en VeuTV»: el canal no tiene ninguna emisión que la aplicación pueda
   reproducir (por ejemplo, solo está en YouTube o no emite por internet). Estos canales
-  solo aparecen si se ha elegido «Mostrar» en el apartado «Catálogo» de la configuración, y
+  solo aparecen si has elegido «Mostrar» en el apartado «Catálogo» de la configuración, y
   no se pueden elegir.
 - Los avisos de zona («solo funciona desde Cataluña» o «desde España») significan que
-  alguna dirección solo se ve desde esa zona. Si el dispositivo está fuera, use otra
-  dirección del canal o pruébelo antes de guardarlo.
+  alguna dirección solo se ve desde esa zona. Si el dispositivo está fuera, usa otra
+  dirección del canal o pruébalo antes de guardarlo.
 
 Algunas emisiones solo funcionan si la aplicación se identifica de una forma concreta (una
 cabecera `User-Agent`). Cuando el catálogo lo indica, VeuTV lo configura solo al añadir el
 canal.
 
-Si el catálogo no se puede descargar (la primera vez, sin internet), pulse «Reintentar» o
+Si el catálogo no se puede descargar (la primera vez, sin internet), pulsa «Reintentar» o
 «Añadir a mano».
 
 ## 4. Añadir a mano o cambiar un canal
@@ -106,29 +106,29 @@ El formulario tiene estos campos:
 | Dirección de la emisión | Sí | La dirección HLS del canal; empieza por `https://` o `http://` y suele acabar en `.m3u8`. |
 | Dirección alternativa 1 y 2 | No | Otras direcciones del mismo canal. Si la principal falla, «Reintentar» prueba la siguiente. |
 | Dirección del logotipo | No | Una imagen PNG, JPEG o WebP. Se descarga al guardar y se guarda en el dispositivo. |
-| Posición en la lista | Sí | Dónde aparece el botón. Al añadir, se propone el final. Si elige una posición ocupada, ese canal y los siguientes bajan una posición. |
+| Posición en la lista | Sí | Dónde aparece el botón. Al añadir, se propone el final. Si eliges una posición ocupada, ese canal y los siguientes bajan una posición. |
 | Color | Sí | Uno de los 12 colores, en una lista desplegable. Junto a cada color se indica qué canal lo usa: conviene que cada canal tenga uno distinto. |
-| Identificación del reproductor (User-Agent) | No | Solo si la emisión no se ve sin ella. «Ninguna» (la normal), «Navegador Chrome en Windows», «Chrome con Chromecast» (las dos que usa TDTChannels) u «Otra», para escribirla. Si se cambia, se aplica a todas las direcciones del canal. Los canales del catálogo ya la traen puesta. |
+| Identificación del reproductor (User-Agent) | No | Solo si la emisión no se ve sin ella. «Ninguna» (la normal), «Navegador Chrome en Windows», «Chrome con Chromecast» (las dos que usa TDTChannels) u «Otra», para escribirla. Si la cambias, se aplica a todas las direcciones del canal. Los canales del catálogo ya la traen puesta. |
 
 - **Probar el canal** abre la reproducción tal como la verá la persona usuaria. Al pulsar
-  «Salir» (o Atrás) vuelve al formulario con todo lo escrito.
+  «Salir» (o Atrás) vuelves al formulario con todo lo escrito.
 - **Añadir** (o **Guardar**, si el canal ya existía) lo guarda y vuelve a la lista. Mientras
   falte el nombre o la dirección, o haya una dirección no válida, el botón aparece en gris
   y no hace nada; encima se indica qué falta. «Probar el canal» funciona en cuanto hay una
   dirección válida.
-- **Cancelar** sale sin guardar; si ha cambiado algo, pregunta antes.
+- **Cancelar** sale sin guardar; si has cambiado algo, pregunta antes.
 - **Eliminar el canal** (solo en un canal ya guardado) pide confirmación.
 
 Si el logotipo no se puede descargar, el canal se guarda igualmente y se avisa. La
 aplicación vuelve a intentarlo cada vez que se abre.
 
-> **Importante:** VeuTV no comprueba si una dirección es legítima. Añada solo emisiones
-> públicas de las propias cadenas o que tenga derecho a ver.
+> **Importante:** VeuTV no comprueba si una dirección es legítima. Añade solo emisiones
+> públicas de las propias cadenas o que tengas derecho a ver.
 
 ## 5. Funcionamiento
 
 Ajustes para adaptar la aplicación a la persona que la usa. Cada cambio se guarda al
-momento; no hay que pulsar «Guardar».
+momento; no hace falta pulsar «Guardar».
 
 <p>
   <img src="img/tablet-funcionamiento-v.png" alt="Funcionamiento: la pregunta Pedir un número para entrar en la configuración con Sí y No, los tiempos de Configuración, Salir y Ayuda con los botones menos y más, y el apartado Reproducción." width="320">
@@ -137,7 +137,7 @@ momento; no hay que pulsar «Guardar».
 | Ajuste | Por defecto | Qué hace |
 |---|---|---|
 | Pedir un número para entrar en la configuración | Sí | Con «No», tras mantener pulsado «Configuración» se entra directamente. |
-| Tiempo para mantener pulsado «Configuración» | 1 segundo | De 0,5 a 5 segundos, en pasos de una décima, con «−» y «+». Si los mantiene pulsados, el valor avanza solo. |
+| Tiempo para mantener pulsado «Configuración» | 1 segundo | De 0,5 a 5 segundos, en pasos de una décima, con «−» y «+». Si los mantienes pulsados, el valor avanza solo. |
 | Tiempo para mantener pulsado «Salir» (cerrar la aplicación) | 2 segundos | Igual que el anterior. |
 | Tiempo para mantener pulsado «Ayuda» | Medio segundo | Igual que el anterior. Evita que un toque sin querer abra la ayuda. |
 | Mostrar el volumen en grande al subirlo o bajarlo | No | Con «Sí», al cambiar el volumen (con «−» y «+» o con los botones del aparato) aparece unos segundos el nivel en porcentaje, sobre la imagen. |
@@ -149,7 +149,7 @@ momento; no hay que pulsar «Guardar».
 Con TalkBack activado, los botones no se ocultan nunca.
 
 La primera vez que la imagen se amplía, Android puede mostrar un aviso propio sobre la
-pantalla completa («Para salir, desliza…»). Ciérrelo una vez y no vuelve a salir.
+pantalla completa («Para salir, desliza…»). Ciérralo una vez y no vuelve a salir.
 
 La **ayuda** de la aplicación muestra los tiempos elegidos y, si la imagen se amplía, explica
 el botón redondo.
@@ -167,12 +167,12 @@ VeuTV tiene estas protecciones:
 | **Botón Atrás** | Mientras se ve un canal, hace lo mismo que «Salir»: vuelve a los canales. En la configuración vuelve a la pantalla anterior. | No. |
 | **Configuración aparte** | La persona usuaria no ve ningún menú: «Acerca de», los enlaces externos y los ajustes están en la configuración. | No. |
 
-Si la persona tiene dificultades para mantener pulsado un botón, reduzca el tiempo. Si abre
-la configuración o cierra la aplicación sin querer, auméntelo.
+Si a la persona le cuesta mantener pulsado un botón, reduce el tiempo. Si abre la
+configuración o cierra la aplicación sin querer, auméntalo.
 
 ## 7. Uso diario (para explicárselo a la persona usuaria)
 
-El [manual de uso](MANUAL-USO.md) lo explica con capturas y se puede imprimir. En resumen:
+El [manual de uso](MANUAL-USO.md) lo explica con capturas y puedes imprimirlo. En resumen:
 
 - Al abrir la aplicación aparecen los canales. **Un toque** en un canal lo pone.
 - Mientras se ve un canal:
@@ -183,18 +183,18 @@ El [manual de uso](MANUAL-USO.md) lo explica con capturas y se puede imprimir. E
     redondo de color los vuelve a mostrar (apartado 5).
 - Si un canal no se puede ver, aparece «No se puede ver este canal» y el botón
   «Reintentar».
-- Para cerrar la aplicación, mantenga pulsado «Salir» en la pantalla de canales (2
+- Para cerrar la aplicación, hay que mantener pulsado «Salir» en la pantalla de canales (2
   segundos, o el tiempo elegido en el apartado 5).
 - El botón **«Ayuda»** (con un interrogante) muestra este resumen en la propia aplicación,
   con frases cortas y letra grande.
 
 ## 8. Gratuita y privada
 
-- **Gratuita:** sin compras, suscripciones ni anuncios. Si le resulta útil, puede apoyar el
+- **Gratuita:** sin compras, suscripciones ni anuncios. Si te resulta útil, puedes apoyar el
   proyecto desde «Acerca de», de forma voluntaria.
 - **Sin cuenta:** no hace falta registrarse ni iniciar sesión.
 - **Sin recoger datos:** no tiene analíticas, rastreadores ni informes automáticos de
-  errores. El autor no recibe ninguna información de cómo se usa.
+  errores. No recibo ninguna información de cómo se usa.
 - **Todo en el aparato:** los canales, los ajustes y la copia del catálogo se guardan solo en
   el dispositivo, y se borran al desinstalar la aplicación.
 - **Solo el permiso de internet:** no accede a la ubicación, los contactos, la cámara, el
@@ -208,8 +208,8 @@ Más detalles en la [política de privacidad](https://gabimarti.github.io/veutv/
 
 | Problema | Qué hacer |
 |---|---|
-| «No se puede ver este canal» | Compruebe la conexión a internet. Pruebe el canal desde la configuración. Algunas emisiones solo se ven desde una zona geográfica o han cambiado de dirección: busque la dirección actual en la web oficial de la cadena. |
-| El canal no tiene logotipo | Revise la dirección del logotipo. Debe ser una imagen PNG, JPEG o WebP (no SVG) de menos de 1 MB. |
-| En horizontal desaparecen los botones | Es la imagen ampliada: toque el botón redondo de color. Para que no pase, elija «Nunca» en Funcionamiento (apartado 5). |
-| Los textos salen en otro idioma | Elija el idioma en «Idioma y catálogo». En Android 13 o superior también se puede elegir en los ajustes de Android, en el apartado de idioma de la aplicación. |
-| La pantalla de canales no gira | Respeta el bloqueo de rotación de Android: desactívelo si quiere usarla en horizontal. La reproducción gira siempre. |
+| «No se puede ver este canal» | Comprueba la conexión a internet. Prueba el canal desde la configuración. Algunas emisiones solo se ven desde una zona geográfica o han cambiado de dirección: busca la dirección actual en la web oficial de la cadena. |
+| El canal no tiene logotipo | Revisa la dirección del logotipo. Debe ser una imagen PNG, JPEG o WebP (no SVG) de menos de 1 MB. |
+| En horizontal desaparecen los botones | Es la imagen ampliada: toca el botón redondo de color. Para que no pase, elige «Nunca» en Funcionamiento (apartado 5). |
+| Los textos salen en otro idioma | Elige el idioma en «Idioma y catálogo». En Android 13 o superior también puedes elegirlo en los ajustes de Android, en el apartado de idioma de la aplicación. |
+| La pantalla de canales no gira | Respeta el bloqueo de rotación de Android: desactívalo si quieres usarla en horizontal. La reproducción gira siempre. |

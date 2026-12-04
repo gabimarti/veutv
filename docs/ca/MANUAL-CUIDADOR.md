@@ -2,19 +2,19 @@
 
 *[Versión en castellano](../MANUAL-CUIDADOR.md)*
 
-Aquest manual és per a la persona que prepara l'aplicació: un familiar o una persona
-cuidadora. Qui mira la televisió no necessita entrar mai a la configuració.
+Aquest manual és per a tu si prepares l'aplicació per a una altra persona: un familiar o
+algú que cuides. Qui mira la televisió no necessita entrar mai a la configuració.
 
 ## 1. Entrar a la configuració
 
-1. A la pantalla de canals, **mantingui premut** el botó «Configuració» 1 segon (es pot
-   canviar, vegeu l'apartat 5). Mentre el manté, el botó es va omplint. Un toc normal no fa
-   res.
+1. A la pantalla de canals, **mantén premut** el botó «Configuració» 1 segon (es pot
+   canviar, mira l'apartat 5). Mentre el mantens, el botó es va omplint. Un toc normal no
+   fa res.
 2. Apareix la frase «Per entrar a la configuració, premi el número N» amb tres números.
-   Premi el número que es demana. Si s'equivoca, apareix una altra pregunta; si s'equivoca
-   tres vegades seguides, es torna als canals. Aquesta pregunta es pot desactivar
-   (apartat 5).
-3. Triï la part que vol canviar: **Canals**, **Funcionament** o **Idioma i catàleg**.
+   Prem el número que es demana. Si t'equivoques, apareix una altra pregunta; si
+   t'equivoques tres vegades seguides, es torna als canals. Aquesta pregunta es pot
+   desactivar (apartat 5).
+3. Tria la part que vols canviar: **Canals**, **Funcionament** o **Idioma i catàleg**.
    **Quant a** mostra la versió de l'aplicació (amb el seu número de compilació), el
    contacte i l'enllaç per donar suport al projecte a Ko-fi; és aquí i no a l'ajuda perquè
    la persona usuària no surti de l'aplicació per accident. «Tornar als canals» torna a la
@@ -36,13 +36,13 @@ La pregunta no és una contrasenya: només evita que s'hi entri per accident.
 A **Canals**:
 
 - A dalt, «Tornar» torna a l'elecció de la part de la configuració.
-- Cada canal apareix com un botó amb el seu color. **Toqui'l per canviar-lo.**
+- Cada canal apareix com un botó amb el seu color. **Toca'l per canviar-lo.**
 - Al costat de cada canal (a sota, en un telèfon), les **fletxes** el pugen o el baixen una
   posició i la **paperera** l'elimina, després de preguntar. L'ordre d'aquesta llista és
   l'ordre dels botons a la pantalla principal (d'esquerra a dreta i de dalt a baix).
-- «Cercar» (al catàleg) i «Afegir» (a mà) afegeixen un canal (vegeu els apartats 3 i 4).
-  Es poden tenir fins a **12 canals**; se'n recomanen almenys 3. Amb 12, per afegir-ne un
-  altre cal eliminar-ne un.
+- «Cercar» (al catàleg) i «Afegir» (a mà) afegeixen un canal (mira els apartats 3 i 4).
+  Pots tenir fins a **12 canals**; te'n recomano almenys 3. Amb 12, per afegir-ne un altre
+  n'has d'eliminar un.
 
 A **Idioma i catàleg**:
 
@@ -56,15 +56,15 @@ A **Idioma i catàleg**:
 
 ## 3. Afegir un canal des del catàleg
 
-1. Premi «Cercar». La primera vegada es baixa la llista de canals de
+1. Prem «Cercar». La primera vegada es baixa la llista de canals de
    [TDTChannels](https://www.tdtchannels.com/), que triga uns segons, i se'n desa una
    còpia al dispositiu. Les vegades següents es fa servir aquesta còpia, també sense
    internet; s'indica de quin dia és.
-2. Escrigui part del nom a «Cercar un canal» (no cal posar accents) o desplaci's per la
-   llista. També es pot cercar per zona, per exemple «Cataluña».
-3. Toqui el canal. S'obre el formulari ja omplert: revisi'l, triï la posició i el
-   color, premi «Provar el canal» i després «Afegir». El canal no s'afegeix fins que es
-   prem «Afegir».
+2. Escriu part del nom a «Cercar un canal» (no cal posar accents) o desplaça't per la
+   llista. També pots cercar per zona, per exemple «Cataluña».
+3. Toca el canal. S'obre el formulari ja omplert: revisa'l, tria la posició i el color,
+   prem «Provar el canal» i després «Afegir». El canal no s'afegeix fins que prems
+   «Afegir».
 
 <p>
   <img src="../img/ca/tablet-catalogo-v.png" alt="Catàleg de canals: la data de la còpia, el botó Cercar actualitzacions, el desplegable Categoria o zona, el camp Cercar un canal i la llista de canals; els que ja estan afegits apareixen en verd clar." width="320">
@@ -73,28 +73,28 @@ A **Idioma i catàleg**:
 
 **Cercar actualitzacions** comprova si TDTChannels ha canviat la llista (canals nous o
 adreces noves) i, només si és així, baixa la nova i diu quants canals nous hi ha. Els
-canals que ja té afegits no canvien.
+canals que ja tens afegits no canvien.
 
-Per acotar la llista, triï una **categoria o zona** al desplegable (per exemple
+Per acotar la llista, tria una **categoria o zona** al desplegable (per exemple
 «Generalistas», «Informativos» o «Cataluña»; els noms són els del catàleg, en castellà);
 entre parèntesis, quants canals té.
 
 A la llista:
 
-- Els canals que ja té apareixen en **verd clar** amb «Ja és als seus canals»; es poden
+- Els canals que ja tens apareixen en **verd clar** amb «Ja és als seus canals»; els pots
   afegir igualment. Els altres, en gris fosc.
 - «No es pot veure a VeuTV»: el canal no té cap emissió que l'aplicació pugui reproduir
   (per exemple, només és a YouTube o no emet per internet). Aquests canals només apareixen
-  si s'ha triat «Mostrar» a l'apartat «Catàleg» de la configuració, i no es poden triar.
+  si has triat «Mostrar» a l'apartat «Catàleg» de la configuració, i no es poden triar.
 - Els avisos de zona («només funciona des de Catalunya» o «des d'Espanya») volen dir que
-  alguna adreça només es veu des d'aquesta zona. Si el dispositiu és fora, faci servir una
-  altra adreça del canal o provi'l abans de desar-lo.
+  alguna adreça només es veu des d'aquesta zona. Si el dispositiu és fora, fes servir una
+  altra adreça del canal o prova'l abans de desar-lo.
 
 Algunes emissions només funcionen si l'aplicació s'identifica d'una manera concreta (una
 capçalera `User-Agent`). Quan el catàleg ho indica, VeuTV la configura sola en afegir el
 canal.
 
-Si el catàleg no es pot baixar (la primera vegada, sense internet), premi «Torna-ho a
+Si el catàleg no es pot baixar (la primera vegada, sense internet), prem «Torna-ho a
 provar» o «Afegir a mà».
 
 ## 4. Afegir a mà o canviar un canal
@@ -107,24 +107,24 @@ El formulari té aquests camps:
 | Adreça de l'emissió | Sí | L'adreça HLS del canal; comença per `https://` o `http://` i sol acabar en `.m3u8`. |
 | Adreça alternativa 1 i 2 | No | Altres adreces del mateix canal. Si la principal falla, «Torna-ho a provar» prova la següent. |
 | Adreça del logotip | No | Una imatge PNG, JPEG o WebP. Es baixa en desar i es desa al dispositiu. |
-| Posició a la llista | Sí | On apareix el botó. En afegir, es proposa el final. Si tria una posició ocupada, aquest canal i els següents baixen una posició. |
+| Posició a la llista | Sí | On apareix el botó. En afegir, es proposa el final. Si tries una posició ocupada, aquest canal i els següents baixen una posició. |
 | Color | Sí | Un dels 12 colors, en una llista desplegable. Al costat de cada color s'indica quin canal el fa servir: convé que cada canal en tingui un de diferent. |
-| Identificació del reproductor (User-Agent) | No | Només si l'emissió no es veu sense. «Cap (la normal)», «Navegador Chrome a Windows», «Chrome amb Chromecast» (les dues que fa servir TDTChannels) o «Una altra», per escriure-la. Si es canvia, s'aplica a totes les adreces del canal. Els canals del catàleg ja la porten posada. |
+| Identificació del reproductor (User-Agent) | No | Només si l'emissió no es veu sense. «Cap (la normal)», «Navegador Chrome a Windows», «Chrome amb Chromecast» (les dues que fa servir TDTChannels) o «Una altra», per escriure-la. Si la canvies, s'aplica a totes les adreces del canal. Els canals del catàleg ja la porten posada. |
 
 - **Provar el canal** obre la reproducció tal com la veurà la persona usuària. En prémer
-  «Sortir» (o Enrere) torna al formulari amb tot el que s'hi ha escrit.
+  «Sortir» (o Enrere) tornes al formulari amb tot el que hi has escrit.
 - **Afegir** (o **Desar**, si el canal ja existia) el desa i torna a la llista. Mentre
   faltin el nom o l'adreça, o hi hagi una adreça no vàlida, el botó apareix en gris i no
   fa res; a sobre s'indica què falta. «Provar el canal» funciona tan aviat com hi ha una
   adreça vàlida.
-- **Cancel·lar** surt sense desar; si s'ha canviat alguna cosa, ho pregunta abans.
+- **Cancel·lar** surt sense desar; si has canviat alguna cosa, ho pregunta abans.
 - **Eliminar el canal** (només en un canal ja desat) demana confirmació.
 
 Si el logotip no es pot baixar, el canal es desa igualment i s'avisa. L'aplicació ho torna
 a provar cada vegada que s'obre.
 
-> **Important:** VeuTV no comprova si una adreça és legítima. Afegeixi només emissions
-> públiques de les mateixes cadenes o que tingui dret a veure.
+> **Important:** VeuTV no comprova si una adreça és legítima. Afegeix només emissions
+> públiques de les mateixes cadenes o que tinguis dret a veure.
 
 ## 5. Funcionament
 
@@ -138,7 +138,7 @@ moment; no cal prémer «Desar».
 | Ajust | Per defecte | Què fa |
 |---|---|---|
 | Demanar un número per entrar a la configuració | Sí | Amb «No», després de mantenir premut «Configuració» s'entra directament. |
-| Temps que cal mantenir premut «Configuració» | 1 segon | De 0,5 a 5 segons, en passos d'una dècima, amb «−» i «+». Si es mantenen premuts, el valor avança sol. |
+| Temps que cal mantenir premut «Configuració» | 1 segon | De 0,5 a 5 segons, en passos d'una dècima, amb «−» i «+». Si els mantens premuts, el valor avança sol. |
 | Temps que cal mantenir premut «Sortir» per tancar l'aplicació | 2 segons | Igual que l'anterior. |
 | Temps que cal mantenir premut «Ajuda» | Mig segon | Igual que l'anterior. Evita que un toc sense voler obri l'ajuda. |
 | Mostrar el volum en gran en apujar-lo o abaixar-lo | No | Amb «Sí», en canviar el volum (amb «−» i «+» o amb els botons de l'aparell) apareix uns segons el nivell en percentatge, sobre la imatge. |
@@ -150,7 +150,7 @@ moment; no cal prémer «Desar».
 Amb TalkBack activat, els botons no s'amaguen mai.
 
 La primera vegada que la imatge s'amplia, Android pot mostrar un avís propi sobre la
-pantalla completa (per exemple, «Per sortir, llisca…»). Tanqui'l una vegada i no torna a
+pantalla completa (per exemple, «Per sortir, llisca…»). Tanca'l una vegada i no torna a
 sortir.
 
 L'**ajuda** de l'aplicació mostra els temps triats i, si la imatge s'amplia, explica el
@@ -169,12 +169,12 @@ VeuTV té aquestes proteccions:
 | **Botó Enrere** | Mentre es mira un canal, fa el mateix que «Sortir»: torna als canals. A la configuració torna a la pantalla anterior. | No. |
 | **Configuració separada** | La persona usuària no veu cap menú: «Quant a», els enllaços externs i els ajustos són a la configuració. | No. |
 
-Si la persona té dificultats per mantenir premut un botó, redueixi el temps. Si obre la
-configuració o tanca l'aplicació sense voler, augmenti'l.
+Si a la persona li costa mantenir premut un botó, redueix el temps. Si obre la
+configuració o tanca l'aplicació sense voler, augmenta'l.
 
 ## 7. Ús diari (per explicar-ho a la persona usuària)
 
-El [manual d'ús](MANUAL-US.md) ho explica amb captures i es pot imprimir. En resum:
+El [manual d'ús](MANUAL-US.md) ho explica amb captures i el pots imprimir. En resum:
 
 - En obrir l'aplicació apareixen els canals. **Un toc** en un canal el posa.
 - Mentre es mira un canal:
@@ -185,18 +185,18 @@ El [manual d'ús](MANUAL-US.md) ho explica amb captures i es pot imprimir. En re
     botó rodó de color els torna a mostrar (apartat 5).
 - Si un canal no es pot veure, apareix «No es pot veure aquest canal» i el botó «Torna-ho a
   provar».
-- Per tancar l'aplicació, mantingui premut «Sortir» a la pantalla de canals (2 segons, o el
-  temps triat a l'apartat 5).
+- Per tancar l'aplicació, cal mantenir premut «Sortir» a la pantalla de canals (2 segons, o
+  el temps triat a l'apartat 5).
 - El botó **«Ajuda»** (amb un interrogant) mostra aquest resum a la mateixa aplicació, amb
   frases curtes i lletra gran.
 
 ## 8. Gratuïta i privada
 
-- **Gratuïta:** sense compres, subscripcions ni anuncis. Si li és útil, pot donar suport al
+- **Gratuïta:** sense compres, subscripcions ni anuncis. Si et és útil, pots donar suport al
   projecte des de «Quant a», de manera voluntària.
 - **Sense compte:** no cal registrar-se ni iniciar sessió.
 - **Sense recollir dades:** no té analítiques, rastrejadors ni informes automàtics d'errors.
-  L'autor no rep cap informació de com es fa servir.
+  No rebo cap informació de com es fa servir.
 - **Tot a l'aparell:** els canals, els ajustos i la còpia del catàleg es desen només al
   dispositiu, i s'esborren en desinstal·lar l'aplicació.
 - **Només el permís d'internet:** no accedeix a la ubicació, els contactes, la càmera, el
@@ -210,8 +210,8 @@ Més detalls a la [política de privadesa](https://gabimarti.github.io/veutv/ca/
 
 | Problema | Què cal fer |
 |---|---|
-| «No es pot veure aquest canal» | Comprovi la connexió a internet. Provi el canal des de la configuració. Algunes emissions només es veuen des d'una zona geogràfica o han canviat d'adreça: cerqui l'adreça actual al web oficial de la cadena. |
-| El canal no té logotip | Revisi l'adreça del logotip. Ha de ser una imatge PNG, JPEG o WebP (no SVG) de menys d'1 MB. |
-| En horitzontal desapareixen els botons | És la imatge ampliada: toqui el botó rodó de color. Perquè no passi, triï «Mai» a Funcionament (apartat 5). |
-| Els textos surten en un altre idioma | Triï l'idioma a «Idioma i catàleg». A Android 13 o superior també es pot triar als ajustos d'Android, a l'apartat d'idioma de l'aplicació. |
-| La pantalla de canals no gira | Respecta el bloqueig de rotació d'Android: desactivi'l si la vol fer servir en horitzontal. La reproducció gira sempre. |
+| «No es pot veure aquest canal» | Comprova la connexió a internet. Prova el canal des de la configuració. Algunes emissions només es veuen des d'una zona geogràfica o han canviat d'adreça: cerca l'adreça actual al web oficial de la cadena. |
+| El canal no té logotip | Revisa l'adreça del logotip. Ha de ser una imatge PNG, JPEG o WebP (no SVG) de menys d'1 MB. |
+| En horitzontal desapareixen els botons | És la imatge ampliada: toca el botó rodó de color. Perquè no passi, tria «Mai» a Funcionament (apartat 5). |
+| Els textos surten en un altre idioma | Tria l'idioma a «Idioma i catàleg». A Android 13 o superior també el pots triar als ajustos d'Android, a l'apartat d'idioma de l'aplicació. |
+| La pantalla de canals no gira | Respecta el bloqueig de rotació d'Android: desactiva'l si la vols fer servir en horitzontal. La reproducció gira sempre. |
