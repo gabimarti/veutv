@@ -24,11 +24,12 @@
 
 <main class="wrap">
   <h1>Política de privacidad de VeuTV</h1>
-  <p class="note">Última actualización: 4 de diciembre de 2026.</p>
+  <p class="note">Última actualización: 17 de diciembre de 2026.</p>
 
   <p>VeuTV es una aplicación gratuita para Android que reproduce emisiones de televisión por internet.
     Esta política explica qué información trata la aplicación. En resumen: <strong>VeuTV no recoge, no
-    guarda en ningún servidor y no comparte datos personales.</strong></p>
+    guarda en ningún servidor y no comparte datos personales.</strong> La única excepción son los programas
+    grabados, que se ven con el reproductor de YouTube (lo explica el apartado «Programas grabados»).</p>
 
   <h2>Responsable</h2>
   <p>Gabriel Marti, desarrollador de VeuTV. Contacto:
@@ -38,7 +39,7 @@
   <p>Ninguno. VeuTV:</p>
   <ul>
     <li>no pide crear una cuenta ni iniciar sesión;</li>
-    <li>no tiene anuncios, analíticas, rastreadores ni informes automáticos de errores;</li>
+    <li>no tiene anuncios propios, analíticas, rastreadores ni informes automáticos de errores;</li>
     <li>no tiene servidores propios: el desarrollador no recibe ninguna información de su uso.</li>
   </ul>
 
@@ -47,7 +48,8 @@
   <ul>
     <li>los canales configurados (nombre, direcciones de las emisiones, logotipo, posición y color);</li>
     <li>los ajustes de la aplicación (idioma, tiempos y opciones de funcionamiento);</li>
-    <li>una copia del catálogo de canales y, si se usa, de la guía de programación.</li>
+    <li>una copia del catálogo de canales y, si se usa, de la guía de programación;</li>
+    <li>los programas grabados añadidos y por qué episodio y minuto va cada uno.</li>
   </ul>
   <p>Estos datos no salen del dispositivo y se borran al desinstalar la aplicación o al borrar sus datos
     desde los ajustes de Android.</p>
@@ -60,22 +62,41 @@
     <li><strong>tdtchannels.com</strong>, para descargar el catálogo de canales al consultarlo desde la
       configuración y, en las versiones que lo incluyen y si está activada la opción de mostrar el programa,
       la guía de programación (como mucho una vez al día).</li>
+    <li><strong>youtube.com</strong>, solo si se han añadido programas grabados (mira el apartado siguiente).</li>
   </ul>
   <p>Como en cualquier conexión a internet, esos servidores reciben la dirección IP y datos técnicos de la
     petición (por ejemplo, el tipo de aplicación). VeuTV no les envía ningún dato personal. Esos servicios
     son de terceros y se rigen por sus propias políticas.</p>
 
+  <h2>Programas grabados (YouTube)</h2>
+  <p>Desde la versión 0.3.0, quien configura puede añadir programas grabados: listas de reproducción que las
+    cadenas publican en YouTube. VeuTV usa los servicios de la API de YouTube (YouTube API Services): los
+    programas se ven con el reproductor oficial de YouTube dentro de la aplicación, y la lista de episodios se
+    lee de la dirección pública de cada lista en youtube.com.</p>
+  <ul>
+    <li>Mientras se ve un programa grabado, el reproductor se conecta a YouTube y Google recibe datos como la
+      dirección IP, el vídeo que se ve y datos técnicos del aparato. El reproductor puede guardar y leer cookies
+      o datos parecidos en el dispositivo, y YouTube puede mostrar anuncios. Eso lo decide Google, no VeuTV.</li>
+    <li>VeuTV no envía a YouTube ningún dato personal y no se inicia sesión en ninguna cuenta de YouTube.</li>
+    <li>Si no se añade ningún programa grabado, VeuTV no se conecta a YouTube.</li>
+  </ul>
+  <p>Al usar los programas grabados se aceptan las
+    <a href="https://www.youtube.com/t/terms">condiciones de servicio de YouTube</a>, y Google trata esos datos
+    según su <a href="https://policies.google.com/privacy">política de privacidad</a>. Antes de añadir el primer
+    programa, la aplicación pide aceptarlo.</p>
+
   <h2>Enlaces externos</h2>
   <p>En las versiones que incluyen el apartado «Acerca de», los enlaces de correo, de la página del autor y
     de Ko-fi solo se abren si se tocan, y lo hacen en otra aplicación (el correo o el navegador), con sus
-    propias condiciones.</p>
+    propias condiciones. Lo mismo pasa con los enlaces del aviso de YouTube.</p>
 
   <h2>Permisos</h2>
   <p>VeuTV solo pide el permiso de acceso a internet. No accede a la ubicación, los contactos, la cámara,
     el micrófono ni los archivos del dispositivo.</p>
 
   <h2>Menores</h2>
-  <p>VeuTV no está dirigida a menores y no recoge datos de nadie, tampoco de menores.</p>
+  <p>VeuTV no está dirigida a menores y no recoge datos de nadie, tampoco de menores. Los programas grabados
+    del catálogo son programas de televisión para el público general, no dirigidos a niños.</p>
 
   <h2>Esta web</h2>
   <p>Esta web está alojada en GitHub Pages y las descargas, en GitHub. No usa cookies ni analíticas propias,

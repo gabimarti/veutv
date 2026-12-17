@@ -7,14 +7,14 @@ quien cuidas. Quien ve la televisión no necesita entrar nunca en la configuraci
 
 ## 1. Entrar en la configuración
 
-1. En la pantalla de canales, **mantén pulsado** el botón «Configuración» 1 segundo (se
-   puede cambiar, mira el apartado 5). Mientras lo mantienes, el botón se va rellenando. Un
+1. En la pantalla de canales, **mantén pulsado** el botón «Configuración» medio segundo (se
+   puede cambiar, mira el apartado 6). Mientras lo mantienes, el botón se va rellenando. Un
    toque normal no hace nada.
 2. Aparece la frase «Para entrar en la configuración, pulse el número N» con tres números.
    Pulsa el número que se pide. Si te equivocas, aparece otra pregunta; si te equivocas tres
-   veces seguidas, se vuelve a los canales. Esta pregunta se puede desactivar (apartado 5).
-3. Elige la parte que quieres cambiar: **Canales**, **Funcionamiento** o **Idioma y
-   catálogo**. **Acerca de** muestra la versión de la aplicación (con su número de
+   veces seguidas, se vuelve a los canales. Esta pregunta se puede desactivar (apartado 6).
+3. Elige la parte que quieres cambiar: **Canales**, **Programas grabados** (apartado 5),
+   **Funcionamiento** o **Idioma y catálogo**. **Acerca de** muestra la versión de la aplicación (con su número de
    compilación), el contacto y el enlace para apoyar el proyecto en Ko-fi; está aquí y no
    en la ayuda para que la persona usuaria no salga de la aplicación por accidente. «Volver
    a los canales» regresa a la pantalla principal.
@@ -125,7 +125,40 @@ aplicación vuelve a intentarlo cada vez que se abre.
 > **Importante:** VeuTV no comprueba si una dirección es legítima. Añade solo emisiones
 > públicas de las propias cadenas o que tengas derecho a ver.
 
-## 5. Funcionamiento
+## 5. Programas grabados
+
+Además de los canales en directo, VeuTV puede mostrar **programas completos que las propias
+cadenas publican en YouTube** en listas de reproducción (por ejemplo, todos los episodios de
+un concurso). Se configuran en **Programas grabados**, igual que los canales:
+
+- Puedes tener hasta **10 programas**. La lista funciona como la de canales: un toque en un
+  programa para cambiarlo, flechas para moverlo y papelera para eliminarlo.
+- «Buscar» muestra un catálogo de programas de canales oficiales de las cadenas, incluido en
+  la aplicación.
+- «Añadir» pide el **enlace de la lista de YouTube**: en YouTube, abre la lista de
+  reproducción del programa y copia su enlace con «Compartir». Debe contener «list=». Como en
+  los canales, eliges el nombre, el color y la posición.
+- «Probar el programa» lo reproduce sin guardarlo.
+- Con algún programa añadido, en la pantalla principal aparece el botón **Grabados**, después
+  de los canales.
+
+**Aviso de YouTube.** La primera vez que añades un programa aparece la pantalla «Programas
+grabados y YouTube». Explica que los programas se ven con el reproductor oficial de YouTube
+y que Google recibe datos del reproductor (como la dirección IP y qué vídeo se ve), y tiene
+enlaces a las condiciones de YouTube, a la privacidad de Google y a la de VeuTV. Para
+seguir, toca **Acepto**. Solo se pregunta una vez.
+
+Al verlos:
+
+- VeuTV recuerda por dónde va cada programa y sigue donde se dejó.
+- Al acabar un episodio empieza el siguiente. «Anterior» y «Siguiente» cambian de episodio.
+- Los botones «− 1 min», «Inicio» y «+ 1 min» se activan en Funcionamiento (apartado 6).
+- YouTube puede mostrar anuncios, y VeuTV no los puede saltar.
+
+> **Importante:** VeuTV no comprueba quién publica la lista. Añade solo listas de los
+> canales oficiales de las cadenas.
+
+## 6. Funcionamiento
 
 Ajustes para adaptar la aplicación a la persona que la usa. Cada cambio se guarda al
 momento; no hace falta pulsar «Guardar».
@@ -137,14 +170,16 @@ momento; no hace falta pulsar «Guardar».
 | Ajuste | Por defecto | Qué hace |
 |---|---|---|
 | Pedir un número para entrar en la configuración | Sí | Con «No», tras mantener pulsado «Configuración» se entra directamente. |
-| Tiempo para mantener pulsado «Configuración» | 1 segundo | De 0,5 a 5 segundos, en pasos de una décima, con «−» y «+». Si los mantienes pulsados, el valor avanza solo. |
-| Tiempo para mantener pulsado «Salir» (cerrar la aplicación) | 2 segundos | Igual que el anterior. |
+| Tiempo para mantener pulsado «Configuración» | 0,5 segundos | De 0,5 a 5 segundos, en pasos de una décima, con «−» y «+». Si los mantienes pulsados, el valor avanza solo. |
+| Tiempo para mantener pulsado «Salir» (cerrar la aplicación) | 0,5 segundos | Igual que el anterior. |
 | Tiempo para mantener pulsado «Ayuda» | Medio segundo | Igual que el anterior. Evita que un toque sin querer abra la ayuda. |
-| Mostrar el volumen en grande al subirlo o bajarlo | No | Con «Sí», al cambiar el volumen (con «−» y «+» o con los botones del aparato) aparece unos segundos el nivel en porcentaje, sobre la imagen. |
+| Mostrar el volumen en grande al subirlo o bajarlo | Sí | Al cambiar el volumen (con «−» y «+» o con los botones del aparato) aparece unos segundos el nivel en porcentaje, sobre la imagen. Si la aplicación ya estaba instalada antes, conserva el valor que tenía. |
+| Reforzar el volumen de los canales | No | Para los canales que se oyen bajos con el volumen del aparato al máximo: «Un poco» o «Mucho». Con «Mucho», en algunos canales el sonido puede distorsionarse. No cambia los programas grabados. |
+| En los programas grabados, botones para retroceder o avanzar 1 minuto y volver al inicio | No | Añade «− 1 min», «Inicio» y «+ 1 min» debajo de la imagen. Vienen desactivados para que la pantalla tenga menos botones. |
 | Mostrar el programa que se emite al poner un canal | Sí | Al empezar a verse la imagen, aparecen unos segundos abajo el título del programa y su horario. Usa la guía de programación de TDTChannels, que se descarga como mucho una vez al día. Solo funciona con canales añadidos desde el catálogo y que tengan guía. |
 | En horizontal, ocultar los botones y ampliar la imagen | 10 segundos | Tiempo sin tocar la pantalla tras el que la imagen ocupa toda la pantalla: de 3 a 60 segundos, de uno en uno, o «Nunca», que deja los botones siempre a la vista. En vertical no se ocultan nunca. |
-| Esquina del botón redondo | Arriba a la izquierda | Dónde aparece el botón con la «M» que vuelve a mostrar los botones. El altavoz tachado (sin sonido) sale en la otra esquina del mismo borde. |
-| Color del botón redondo | Rojo | Rojo, amarillo, verde, azul o blanco. |
+| Esquina del botón de menú | Arriba a la derecha | Dónde aparece el botón de las tres líneas que vuelve a mostrar los botones. El altavoz tachado (sin sonido) sale en la otra esquina del mismo borde. |
+| Color del botón de menú | Rojo | Rojo, amarillo, verde, azul o blanco. |
 
 Con TalkBack activado, los botones no se ocultan nunca.
 
@@ -152,17 +187,17 @@ La primera vez que la imagen se amplía, Android puede mostrar un aviso propio s
 pantalla completa («Para salir, desliza…»). Ciérralo una vez y no vuelve a salir.
 
 La **ayuda** de la aplicación muestra los tiempos elegidos y, si la imagen se amplía, explica
-el botón redondo.
+el botón de menú.
 
-## 6. Medidas contra los toques sin querer
+## 7. Medidas contra los toques sin querer
 
 Muchas personas mayores tocan la pantalla sin querer, con temblores o con más de un dedo.
 VeuTV tiene estas protecciones:
 
 | Protección | Cómo funciona | Se puede ajustar |
 |---|---|---|
-| **Mantener pulsado** «Configuración», «Salir» y «Ayuda» | Un toque normal no hace nada. Mientras se mantiene pulsado, el botón se llena de color; si se levanta el dedo antes de que se llene, no pasa nada. | Sí: el tiempo de cada botón, de 0,5 a 5 segundos (apartado 5). |
-| **Pregunta del número** | Para entrar en la configuración hay que pulsar el número que se pide entre tres. Tres fallos seguidos vuelven a los canales. | Sí: se puede desactivar (apartado 5). |
+| **Mantener pulsado** «Configuración», «Salir» y «Ayuda» | Un toque normal no hace nada. Mientras se mantiene pulsado, el botón se llena de color; si se levanta el dedo antes de que se llene, no pasa nada. | Sí: el tiempo de cada botón, de 0,5 a 5 segundos (apartado 6). |
+| **Pregunta del número** | Para entrar en la configuración hay que pulsar el número que se pide entre tres. Tres fallos seguidos vuelven a los canales. | Sí: se puede desactivar (apartado 6). |
 | **Toques repetidos** | Después de poner un canal, salir de él, silenciar, reintentar o abrir la ayuda, durante un segundo no se tiene en cuenta ningún otro toque. Así, un temblor o un doble toque no pone un canal y lo quita con el mismo gesto. | No. |
 | **Botón Atrás** | Mientras se ve un canal, hace lo mismo que «Salir»: vuelve a los canales. En la configuración vuelve a la pantalla anterior. | No. |
 | **Configuración aparte** | La persona usuaria no ve ningún menú: «Acerca de», los enlaces externos y los ajustes están en la configuración. | No. |
@@ -170,7 +205,7 @@ VeuTV tiene estas protecciones:
 Si a la persona le cuesta mantener pulsado un botón, reduce el tiempo. Si abre la
 configuración o cierra la aplicación sin querer, auméntalo.
 
-## 7. Uso diario (para explicárselo a la persona usuaria)
+## 8. Uso diario (para explicárselo a la persona usuaria)
 
 El [manual de uso](MANUAL-USO.md) lo explica con capturas y puedes imprimirlo. En resumen:
 
@@ -180,17 +215,20 @@ El [manual de uso](MANUAL-USO.md) lo explica con capturas y puedes imprimirlo. E
   - «−» y «+» bajan y suben el volumen; también los botones de volumen del dispositivo;
   - «Salir» vuelve a los canales. El botón Atrás del dispositivo hace lo mismo.
   - En horizontal, los botones se ocultan tras un rato sin tocar la pantalla; el botón
-    redondo de color los vuelve a mostrar (apartado 5).
+    de menú los vuelve a mostrar (apartado 6).
+- Si hay programas grabados, el botón «Grabados» abre su lista. Un toque en un programa lo
+  pone donde se dejó; «Anterior» y «Siguiente» cambian de episodio.
 - Si un canal no se puede ver, aparece «No se puede ver este canal» y el botón
   «Reintentar».
-- Para cerrar la aplicación, hay que mantener pulsado «Salir» en la pantalla de canales (2
-  segundos, o el tiempo elegido en el apartado 5).
+- Para cerrar la aplicación, hay que mantener pulsado «Salir» en la pantalla de canales (medio
+  segundo, o el tiempo elegido en el apartado 6).
 - El botón **«Ayuda»** (con un interrogante) muestra este resumen en la propia aplicación,
   con frases cortas y letra grande.
 
-## 8. Gratuita y privada
+## 9. Gratuita y privada
 
-- **Gratuita:** sin compras, suscripciones ni anuncios. Si te resulta útil, puedes apoyar el
+- **Gratuita:** sin compras, suscripciones ni anuncios (en los programas grabados, YouTube
+  puede poner los suyos). Si te resulta útil, puedes apoyar el
   proyecto desde «Acerca de», de forma voluntaria.
 - **Sin cuenta:** no hace falta registrarse ni iniciar sesión.
 - **Sin recoger datos:** no tiene analíticas, rastreadores ni informes automáticos de
@@ -199,17 +237,21 @@ El [manual de uso](MANUAL-USO.md) lo explica con capturas y puedes imprimirlo. E
   el dispositivo, y se borran al desinstalar la aplicación.
 - **Solo el permiso de internet:** no accede a la ubicación, los contactos, la cámara, el
   micrófono ni los archivos.
-- Solo se conecta a los servidores de las emisiones y de los logotipos configurados, y a
-  TDTChannels para el catálogo y la guía de programación.
+- Solo se conecta a los servidores de las emisiones y de los logotipos configurados, a
+  TDTChannels para el catálogo y la guía de programación y, si hay programas grabados, a
+  YouTube.
+- **Programas grabados:** se ven con el reproductor de YouTube, y mientras tanto Google
+  recibe datos del reproductor según su propia política de privacidad. Si no añades
+  programas grabados, VeuTV no se conecta a YouTube.
 
 Más detalles en la [política de privacidad](https://gabimarti.github.io/veutv/es/privacidad.html).
 
-## 9. Problemas frecuentes
+## 10. Problemas frecuentes
 
 | Problema | Qué hacer |
 |---|---|
 | «No se puede ver este canal» | Comprueba la conexión a internet. Prueba el canal desde la configuración. Algunas emisiones solo se ven desde una zona geográfica o han cambiado de dirección: busca la dirección actual en la web oficial de la cadena. |
 | El canal no tiene logotipo | Revisa la dirección del logotipo. Debe ser una imagen PNG, JPEG o WebP (no SVG) de menos de 1 MB. |
-| En horizontal desaparecen los botones | Es la imagen ampliada: toca el botón redondo de color. Para que no pase, elige «Nunca» en Funcionamiento (apartado 5). |
+| En horizontal desaparecen los botones | Es la imagen ampliada: toca el botón de menú. Para que no pase, elige «Nunca» en Funcionamiento (apartado 6). |
 | Los textos salen en otro idioma | Elige el idioma en «Idioma y catálogo». En Android 13 o superior también puedes elegirlo en los ajustes de Android, en el apartado de idioma de la aplicación. |
 | La pantalla de canales no gira | Respeta el bloqueo de rotación de Android: desactívalo si quieres usarla en horizontal. La reproducción gira siempre. |

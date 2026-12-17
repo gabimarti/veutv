@@ -7,14 +7,15 @@ algú que cuides. Qui mira la televisió no necessita entrar mai a la configurac
 
 ## 1. Entrar a la configuració
 
-1. A la pantalla de canals, **mantén premut** el botó «Configuració» 1 segon (es pot
-   canviar, mira l'apartat 5). Mentre el mantens, el botó es va omplint. Un toc normal no
+1. A la pantalla de canals, **mantén premut** el botó «Configuració» mig segon (es pot
+   canviar, mira l'apartat 6). Mentre el mantens, el botó es va omplint. Un toc normal no
    fa res.
 2. Apareix la frase «Per entrar a la configuració, premi el número N» amb tres números.
    Prem el número que es demana. Si t'equivoques, apareix una altra pregunta; si
    t'equivoques tres vegades seguides, es torna als canals. Aquesta pregunta es pot
-   desactivar (apartat 5).
-3. Tria la part que vols canviar: **Canals**, **Funcionament** o **Idioma i catàleg**.
+   desactivar (apartat 6).
+3. Tria la part que vols canviar: **Canals**, **Programes gravats** (apartat 5),
+   **Funcionament** o **Idioma i catàleg**.
    **Quant a** mostra la versió de l'aplicació (amb el seu número de compilació), el
    contacte i l'enllaç per donar suport al projecte a Ko-fi; és aquí i no a l'ajuda perquè
    la persona usuària no surti de l'aplicació per accident. «Tornar als canals» torna a la
@@ -126,7 +127,40 @@ a provar cada vegada que s'obre.
 > **Important:** VeuTV no comprova si una adreça és legítima. Afegeix només emissions
 > públiques de les mateixes cadenes o que tinguis dret a veure.
 
-## 5. Funcionament
+## 5. Programes gravats
+
+A més dels canals en directe, VeuTV pot mostrar **programes complets que les mateixes cadenes
+publiquen a YouTube** en llistes de reproducció (per exemple, tots els episodis d'un
+concurs). Es configuren a **Programes gravats**, igual que els canals:
+
+- Pots tenir fins a **10 programes**. La llista funciona com la de canals: un toc en un
+  programa per canviar-lo, fletxes per moure'l i paperera per eliminar-lo.
+- «Cercar» mostra un catàleg de programes de canals oficials de les cadenes, inclòs a
+  l'aplicació.
+- «Afegir» demana l'**enllaç de la llista de YouTube**: a YouTube, obre la llista de
+  reproducció del programa i copia'n l'enllaç amb «Compartir». Ha de contenir «list=». Com
+  als canals, tries el nom, el color i la posició.
+- «Provar el programa» el reprodueix sense desar-lo.
+- Amb algun programa afegit, a la pantalla principal apareix el botó **Gravats**, després
+  dels canals.
+
+**Avís de YouTube.** La primera vegada que afegeixes un programa apareix la pantalla
+«Programes gravats i YouTube». Explica que els programes es veuen amb el reproductor oficial
+de YouTube i que Google rep dades del reproductor (com l'adreça IP i quin vídeo es veu), i
+té enllaços a les condicions de YouTube, a la privadesa de Google i a la de VeuTV. Per
+continuar, toca **Accepto**. Només es pregunta un cop.
+
+En mirar-los:
+
+- VeuTV recorda per on va cada programa i continua on es va deixar.
+- Quan s'acaba un episodi comença el següent. «Anterior» i «Següent» canvien d'episodi.
+- Els botons «− 1 min», «Inici» i «+ 1 min» s'activen a Funcionament (apartat 6).
+- YouTube pot mostrar anuncis, i VeuTV no els pot saltar.
+
+> **Important:** VeuTV no comprova qui publica la llista. Afegeix només llistes dels canals
+> oficials de les cadenes.
+
+## 6. Funcionament
 
 Ajustos per adaptar l'aplicació a la persona que la fa servir. Cada canvi es desa al
 moment; no cal prémer «Desar».
@@ -138,14 +172,16 @@ moment; no cal prémer «Desar».
 | Ajust | Per defecte | Què fa |
 |---|---|---|
 | Demanar un número per entrar a la configuració | Sí | Amb «No», després de mantenir premut «Configuració» s'entra directament. |
-| Temps que cal mantenir premut «Configuració» | 1 segon | De 0,5 a 5 segons, en passos d'una dècima, amb «−» i «+». Si els mantens premuts, el valor avança sol. |
-| Temps que cal mantenir premut «Sortir» per tancar l'aplicació | 2 segons | Igual que l'anterior. |
+| Temps que cal mantenir premut «Configuració» | 0,5 segons | De 0,5 a 5 segons, en passos d'una dècima, amb «−» i «+». Si els mantens premuts, el valor avança sol. |
+| Temps que cal mantenir premut «Sortir» per tancar l'aplicació | 0,5 segons | Igual que l'anterior. |
 | Temps que cal mantenir premut «Ajuda» | Mig segon | Igual que l'anterior. Evita que un toc sense voler obri l'ajuda. |
-| Mostrar el volum en gran en apujar-lo o abaixar-lo | No | Amb «Sí», en canviar el volum (amb «−» i «+» o amb els botons de l'aparell) apareix uns segons el nivell en percentatge, sobre la imatge. |
+| Mostrar el volum en gran en apujar-lo o abaixar-lo | Sí | En canviar el volum (amb «−» i «+» o amb els botons de l'aparell) apareix uns segons el nivell en percentatge, sobre la imatge. Si l'aplicació ja estava instal·lada abans, conserva el valor que tenia. |
+| Reforçar el volum dels canals | No | Per als canals que se senten fluixos amb el volum de l'aparell al màxim: «Una mica» o «Molt». Amb «Molt», en alguns canals el so pot distorsionar-se. No canvia els programes gravats. |
+| Als programes gravats, botons per retrocedir o avançar 1 minut i tornar a l'inici | No | Afegeix «− 1 min», «Inici» i «+ 1 min» sota la imatge. Venen desactivats perquè la pantalla tingui menys botons. |
 | Mostrar el programa que s'emet en posar un canal | Sí | Quan la imatge es comença a veure, apareixen uns segons a baix el títol del programa i el seu horari. Fa servir la guia de programació de TDTChannels, que es baixa com a molt un cop al dia. Només funciona amb canals afegits des del catàleg i que tinguin guia. |
 | En horitzontal, amagar els botons i ampliar la imatge | 10 segons | Temps sense tocar la pantalla després del qual la imatge ocupa tota la pantalla: de 3 a 60 segons, d'un en un, o «Mai», que deixa els botons sempre a la vista. En vertical no s'amaguen mai. |
-| Cantonada del botó rodó | A dalt a l'esquerra | On apareix el botó amb la «M» que torna a mostrar els botons. L'altaveu ratllat (sense so) surt a l'altra cantonada de la mateixa vora. |
-| Color del botó rodó | Vermell | Vermell, groc, verd, blau o blanc. |
+| Cantonada del botó de menú | A dalt a la dreta | On apareix el botó de les tres línies que torna a mostrar els botons. L'altaveu ratllat (sense so) surt a l'altra cantonada de la mateixa vora. |
+| Color del botó de menú | Vermell | Vermell, groc, verd, blau o blanc. |
 
 Amb TalkBack activat, els botons no s'amaguen mai.
 
@@ -154,17 +190,17 @@ pantalla completa (per exemple, «Per sortir, llisca…»). Tanca'l una vegada i
 sortir.
 
 L'**ajuda** de l'aplicació mostra els temps triats i, si la imatge s'amplia, explica el
-botó rodó.
+botó de menú.
 
-## 6. Mesures contra els tocs sense voler
+## 7. Mesures contra els tocs sense voler
 
 Moltes persones grans toquen la pantalla sense voler, amb tremolors o amb més d'un dit.
 VeuTV té aquestes proteccions:
 
 | Protecció | Com funciona | Es pot ajustar |
 |---|---|---|
-| **Mantenir premut** «Configuració», «Sortir» i «Ajuda» | Un toc normal no fa res. Mentre es manté premut, el botó s'omple de color; si s'aixeca el dit abans que s'ompli, no passa res. | Sí: el temps de cada botó, de 0,5 a 5 segons (apartat 5). |
-| **Pregunta del número** | Per entrar a la configuració cal prémer el número que es demana entre tres. Tres errors seguits tornen als canals. | Sí: es pot desactivar (apartat 5). |
+| **Mantenir premut** «Configuració», «Sortir» i «Ajuda» | Un toc normal no fa res. Mentre es manté premut, el botó s'omple de color; si s'aixeca el dit abans que s'ompli, no passa res. | Sí: el temps de cada botó, de 0,5 a 5 segons (apartat 6). |
+| **Pregunta del número** | Per entrar a la configuració cal prémer el número que es demana entre tres. Tres errors seguits tornen als canals. | Sí: es pot desactivar (apartat 6). |
 | **Tocs repetits** | Després de posar un canal, sortir-ne, silenciar, tornar-ho a provar o obrir l'ajuda, durant un segon no es té en compte cap altre toc. Així, un tremolor o un doble toc no posa un canal i el treu amb el mateix gest. | No. |
 | **Botó Enrere** | Mentre es mira un canal, fa el mateix que «Sortir»: torna als canals. A la configuració torna a la pantalla anterior. | No. |
 | **Configuració separada** | La persona usuària no veu cap menú: «Quant a», els enllaços externs i els ajustos són a la configuració. | No. |
@@ -172,7 +208,7 @@ VeuTV té aquestes proteccions:
 Si a la persona li costa mantenir premut un botó, redueix el temps. Si obre la
 configuració o tanca l'aplicació sense voler, augmenta'l.
 
-## 7. Ús diari (per explicar-ho a la persona usuària)
+## 8. Ús diari (per explicar-ho a la persona usuària)
 
 El [manual d'ús](MANUAL-US.md) ho explica amb captures i el pots imprimir. En resum:
 
@@ -182,17 +218,20 @@ El [manual d'ús](MANUAL-US.md) ho explica amb captures i el pots imprimir. En r
   - «−» i «+» abaixen i apugen el volum; també els botons de volum del dispositiu;
   - «Sortir» torna als canals. El botó Enrere del dispositiu fa el mateix.
   - En horitzontal, els botons s'amaguen després d'una estona sense tocar la pantalla; el
-    botó rodó de color els torna a mostrar (apartat 5).
+    botó de menú els torna a mostrar (apartat 6).
+- Si hi ha programes gravats, el botó «Gravats» obre la seva llista. Un toc en un programa el
+  posa on es va deixar; «Anterior» i «Següent» canvien d'episodi.
 - Si un canal no es pot veure, apareix «No es pot veure aquest canal» i el botó «Torna-ho a
   provar».
-- Per tancar l'aplicació, cal mantenir premut «Sortir» a la pantalla de canals (2 segons, o
-  el temps triat a l'apartat 5).
+- Per tancar l'aplicació, cal mantenir premut «Sortir» a la pantalla de canals (mig segon, o
+  el temps triat a l'apartat 6).
 - El botó **«Ajuda»** (amb un interrogant) mostra aquest resum a la mateixa aplicació, amb
   frases curtes i lletra gran.
 
-## 8. Gratuïta i privada
+## 9. Gratuïta i privada
 
-- **Gratuïta:** sense compres, subscripcions ni anuncis. Si et és útil, pots donar suport al
+- **Gratuïta:** sense compres, subscripcions ni anuncis (als programes gravats, YouTube hi pot
+  posar els seus). Si et és útil, pots donar suport al
   projecte des de «Quant a», de manera voluntària.
 - **Sense compte:** no cal registrar-se ni iniciar sessió.
 - **Sense recollir dades:** no té analítiques, rastrejadors ni informes automàtics d'errors.
@@ -201,17 +240,21 @@ El [manual d'ús](MANUAL-US.md) ho explica amb captures i el pots imprimir. En r
   dispositiu, i s'esborren en desinstal·lar l'aplicació.
 - **Només el permís d'internet:** no accedeix a la ubicació, els contactes, la càmera, el
   micròfon ni els fitxers.
-- Només es connecta als servidors de les emissions i dels logotips configurats, i a
-  TDTChannels per al catàleg i la guia de programació.
+- Només es connecta als servidors de les emissions i dels logotips configurats, a
+  TDTChannels per al catàleg i la guia de programació i, si hi ha programes gravats, a
+  YouTube.
+- **Programes gravats:** es veuen amb el reproductor de YouTube, i mentrestant Google rep
+  dades del reproductor segons la seva pròpia política de privadesa. Si no afegeixes
+  programes gravats, VeuTV no es connecta a YouTube.
 
 Més detalls a la [política de privadesa](https://gabimarti.github.io/veutv/ca/privacitat.html).
 
-## 9. Problemes freqüents
+## 10. Problemes freqüents
 
 | Problema | Què cal fer |
 |---|---|
 | «No es pot veure aquest canal» | Comprova la connexió a internet. Prova el canal des de la configuració. Algunes emissions només es veuen des d'una zona geogràfica o han canviat d'adreça: cerca l'adreça actual al web oficial de la cadena. |
 | El canal no té logotip | Revisa l'adreça del logotip. Ha de ser una imatge PNG, JPEG o WebP (no SVG) de menys d'1 MB. |
-| En horitzontal desapareixen els botons | És la imatge ampliada: toca el botó rodó de color. Perquè no passi, tria «Mai» a Funcionament (apartat 5). |
+| En horitzontal desapareixen els botons | És la imatge ampliada: toca el botó de menú. Perquè no passi, tria «Mai» a Funcionament (apartat 6). |
 | Els textos surten en un altre idioma | Tria l'idioma a «Idioma i catàleg». A Android 13 o superior també el pots triar als ajustos d'Android, a l'apartat d'idioma de l'aplicació. |
 | La pantalla de canals no gira | Respecta el bloqueig de rotació d'Android: desactiva'l si la vols fer servir en horitzontal. La reproducció gira sempre. |

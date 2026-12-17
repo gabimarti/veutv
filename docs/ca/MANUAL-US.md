@@ -29,7 +29,7 @@ A sota dels canals (a la dreta, si l'aparell està en horitzontal) hi ha tres bo
 
 | Botó | Per a què serveix |
 |---|---|
-| **Sortir** | Tanca l'aplicació. L'has de **mantenir premut** fins que s'ompli (2 segons, si qui t'ajuda no ha canviat el temps). |
+| **Sortir** | Tanca l'aplicació. L'has de **mantenir premut** fins que s'ompli (mig segon, si qui t'ajuda no ha canviat el temps). |
 | **Ajuda** | Mostra un resum d'aquest manual amb lletra gran. L'has de **mantenir premut** un moment, fins que s'ompli (mig segon, si qui t'ajuda no ha canviat el temps). |
 | **Configuració** | És per a qui t'ajuda. Amb un toc normal no fa res. |
 
@@ -71,8 +71,8 @@ botons passen a la dreta. Gira encara que estigui activat el bloqueig de rotaci�
 </p>
 
 En horitzontal, si no toques la pantalla durant **10 segons**, els botons s'amaguen i la
-imatge ocupa **tota la pantalla**. En una cantonada queda un petit **botó rodó de color amb
-una «M»** (vermell, a dalt a l'esquerra, si no s'ha canviat). **Toca'l i els botons tornen
+imatge ocupa **tota la pantalla**. En una cantonada queda un **botó quadrat de color amb
+tres línies** (vermell, a dalt a la dreta, si no s'ha canviat). **Toca'l i els botons tornen
 a aparèixer.** Si no toques res, es tornen a amagar al cap del mateix temps.
 
 <p>
@@ -82,7 +82,7 @@ a aparèixer.** Si no toques res, es tornen a amagar al cap del mateix temps.
 Si has tret el so, en una cantonada de la imatge es veu un **altaveu ratllat**. Per tornar
 a sentir-hi, toca «Activar el so» o apuja el volum.
 
-Qui t'ajuda pot canviar aquest temps, la cantonada i el color del botó rodó, o fer que els
+Qui t'ajuda pot canviar aquest temps, la cantonada i el color d'aquest botó, o fer que els
 botons no s'amaguin mai.
 
 ## 4. Canviar de canal
@@ -90,7 +90,34 @@ botons no s'amaguin mai.
 1. Toca **Sortir**.
 2. Toca el canal que vols veure.
 
-## 5. Si un canal no es veu
+## 5. Programes gravats
+
+Si qui t'ajuda ha afegit programes gravats, després dels canals apareix el botó
+**Gravats**. Són programes complets que les mateixes cadenes publiquen a YouTube.
+
+1. Toca **Gravats**. Apareix la llista de programes.
+2. Toca un programa. Continua **on el vas deixar**; la primera vegada, comença pel primer
+   episodi.
+3. Per tornar als canals, toca **Sortir** a la llista.
+
+Mentre mires un programa gravat, a més de **−**, **+**, **Silenciar** i **Sortir**, hi ha
+aquests botons:
+
+| Botó | Què fa |
+|---|---|
+| **Anterior** | Torna a l'episodi anterior. |
+| **Següent** | Passa a l'episodi següent. |
+| **− 1 min** i **+ 1 min** | Fan retrocedir o avançar un minut. Només hi són si qui t'ajuda els ha activat. |
+| **Inici** | Torna al principi de l'episodi. També només si estan activats. |
+
+- Quan s'acaba un episodi, el següent comença sol.
+- Quan ja els has vist tots, apareix **«No queden programes per veure.»** amb el botó
+  **Tornar a començar**.
+- Com als canals, en girar l'aparell la imatge es veu més gran.
+- Els programes es veuen amb el reproductor de YouTube, que de vegades pot posar anuncis.
+  VeuTV no els pot treure.
+
+## 6. Si un canal no es veu
 
 Apareix el missatge **«No es pot veure aquest canal.»** amb el botó **Torna-ho a provar**.
 
@@ -98,7 +125,7 @@ Apareix el missatge **«No es pot veure aquest canal.»** amb el botó **Torna-h
 2. Si continua sense veure's, comprova que hi ha internet (wifi) i prova-ho més tard.
 3. Si no s'arregla, avisa qui t'ajuda.
 
-## 6. L'ajuda
+## 7. L'ajuda
 
 El botó **Ajuda** (mantén-lo premut un moment) mostra aquest resum a la mateixa aplicació.
 Per tornar als canals, toca **Tornar**.
@@ -107,13 +134,13 @@ Per tornar als canals, toca **Tornar**.
   <img src="../img/ca/tablet-ayuda-v.png" alt="Pantalla d'ajuda: el botó Tornar a dalt i, a sota, apartats amb frases curtes: Veure un canal, Mentre mira un canal, Si un canal no es veu, Tancar l'aplicació i Configuració." width="320">
 </p>
 
-## 7. Tancar VeuTV
+## 8. Tancar VeuTV
 
-A la pantalla de canals, **mantén premut «Sortir»** fins que el botó s'ompli (2 segons, si
+A la pantalla de canals, **mantén premut «Sortir»** fins que el botó s'ompli (mig segon, si
 qui t'ajuda no ha canviat el temps). També pots tornar a la pantalla d'inici amb el botó
 d'inici de l'aparell.
 
-## 8. Si toques un botó sense voler
+## 9. Si toques un botó sense voler
 
 VeuTV està preparada perquè un toc sense voler no faci res greu:
 
@@ -129,12 +156,15 @@ VeuTV està preparada perquè un toc sense voler no faci res greu:
 Si et costa mantenir premuts els botons, o si s'obren sense voler, qui t'ajuda pot canviar
 els temps a la configuració.
 
-## 9. Gratuïta i privada
+## 10. Gratuïta i privada
 
-- VeuTV és **gratuïta**: no té compres, subscripcions ni anuncis.
+- VeuTV és **gratuïta**: no té compres, subscripcions ni anuncis. (Als programes gravats,
+  YouTube hi pot posar els seus.)
 - **No cal cap compte** ni registrar-se.
 - **No recull dades**: no té analítiques ni rastrejadors, i no rebo cap informació de com la
   fas servir.
 - Els canals i els ajustos es desen **només a l'aparell**.
+- Els programes gravats es veuen amb el reproductor de YouTube: mentrestant, Google rep dades
+  del reproductor, segons la seva pròpia política de privadesa.
 
 Més detalls a la [política de privadesa](https://gabimarti.github.io/veutv/ca/privacitat.html).

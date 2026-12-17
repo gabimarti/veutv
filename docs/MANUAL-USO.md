@@ -29,7 +29,7 @@ Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres
 
 | Botón | Para qué sirve |
 |---|---|
-| **Salir** | Cierra la aplicación. Tienes que **mantenerlo pulsado** hasta que se llene (2 segundos, salvo que quien te ayuda haya cambiado el tiempo). |
+| **Salir** | Cierra la aplicación. Tienes que **mantenerlo pulsado** hasta que se llene (medio segundo, salvo que quien te ayuda haya cambiado el tiempo). |
 | **Ayuda** | Muestra un resumen de este manual con letra grande. Tienes que **mantenerlo pulsado** un momento, hasta que se llene (medio segundo, salvo que quien te ayuda haya cambiado el tiempo). |
 | **Configuración** | Es para quien te ayuda. Con un toque normal no hace nada. |
 
@@ -71,8 +71,8 @@ botones pasan a la derecha. Gira aunque esté activado el bloqueo de rotación.
 </p>
 
 En horizontal, si no tocas la pantalla durante **10 segundos**, los botones se ocultan y la
-imagen ocupa **toda la pantalla**. En una esquina queda un pequeño **botón redondo de color
-con una «M»** (rojo, arriba a la izquierda, si no se ha cambiado). **Tócalo y los botones
+imagen ocupa **toda la pantalla**. En una esquina queda un **botón cuadrado de color con
+tres líneas** (rojo, arriba a la derecha, si no se ha cambiado). **Tócalo y los botones
 vuelven a aparecer.** Si no tocas nada, se vuelven a ocultar al cabo del mismo tiempo.
 
 <p>
@@ -82,7 +82,7 @@ vuelven a aparecer.** Si no tocas nada, se vuelven a ocultar al cabo del mismo t
 Si has quitado el sonido, en una esquina de la imagen se ve un **altavoz tachado**. Para
 volver a oír, toca «Activar sonido» o sube el volumen.
 
-Quien te ayuda puede cambiar ese tiempo, la esquina y el color del botón redondo, o hacer
+Quien te ayuda puede cambiar ese tiempo, la esquina y el color de ese botón, o hacer
 que los botones no se oculten nunca.
 
 ## 4. Cambiar de canal
@@ -90,7 +90,34 @@ que los botones no se oculten nunca.
 1. Toca **Salir**.
 2. Toca el canal que quieres ver.
 
-## 5. Si un canal no se ve
+## 5. Programas grabados
+
+Si quien te ayuda ha añadido programas grabados, después de los canales aparece el botón
+**Grabados**. Son programas completos que las propias cadenas publican en YouTube.
+
+1. Toca **Grabados**. Aparece la lista de programas.
+2. Toca un programa. Sigue **donde lo dejaste**; la primera vez, empieza por el primer
+   episodio.
+3. Para volver a los canales, toca **Salir** en la lista.
+
+Mientras ves un programa grabado, además de **−**, **+**, **Silenciar** y **Salir**, hay
+estos botones:
+
+| Botón | Qué hace |
+|---|---|
+| **Anterior** | Vuelve al episodio anterior. |
+| **Siguiente** | Pasa al episodio siguiente. |
+| **− 1 min** y **+ 1 min** | Retroceden o avanzan un minuto. Solo están si quien te ayuda los ha activado. |
+| **Inicio** | Vuelve al principio del episodio. También solo si están activados. |
+
+- Al acabar un episodio, empieza el siguiente solo.
+- Cuando ya has visto todos, aparece **«No quedan programas por ver.»** con el botón
+  **Volver a empezar**.
+- Como en los canales, al girar el aparato la imagen se ve más grande.
+- Los programas se ven con el reproductor de YouTube, que a veces puede poner anuncios.
+  VeuTV no los puede quitar.
+
+## 6. Si un canal no se ve
 
 Aparece el mensaje **«No se puede ver este canal.»** con el botón **Reintentar**.
 
@@ -98,7 +125,7 @@ Aparece el mensaje **«No se puede ver este canal.»** con el botón **Reintenta
 2. Si sigue sin verse, comprueba que hay internet (wifi) y prueba más tarde.
 3. Si no se arregla, avisa a quien te ayuda.
 
-## 6. La ayuda
+## 7. La ayuda
 
 El botón **Ayuda** (mantenlo pulsado un momento) muestra este resumen en la propia
 aplicación. Para volver a los canales, toca **Volver**.
@@ -107,13 +134,13 @@ aplicación. Para volver a los canales, toca **Volver**.
   <img src="img/tablet-ayuda-v.png" alt="Pantalla de ayuda: el botón Volver arriba y, debajo, apartados con frases cortas: Ver un canal, Mientras ve un canal, Si un canal no se ve, Cerrar la aplicación y Configuración." width="320">
 </p>
 
-## 7. Cerrar VeuTV
+## 8. Cerrar VeuTV
 
 En la pantalla de canales, **mantén pulsado «Salir»** hasta que el botón se llene
-(2 segundos, salvo que quien te ayuda haya cambiado el tiempo). También puedes volver a la
+(medio segundo, salvo que quien te ayuda haya cambiado el tiempo). También puedes volver a la
 pantalla de inicio con el botón de inicio del aparato.
 
-## 8. Si tocas un botón sin querer
+## 9. Si tocas un botón sin querer
 
 VeuTV está preparada para que un toque sin querer no haga nada grave:
 
@@ -129,12 +156,15 @@ VeuTV está preparada para que un toque sin querer no haga nada grave:
 Si te cuesta mantener pulsados los botones, o si se abren sin querer, quien te ayuda puede
 cambiar los tiempos en la configuración.
 
-## 9. Gratuita y privada
+## 10. Gratuita y privada
 
-- VeuTV es **gratuita**: no tiene compras, suscripciones ni anuncios.
+- VeuTV es **gratuita**: no tiene compras, suscripciones ni anuncios. (En los programas
+  grabados, YouTube puede poner los suyos.)
 - **No hace falta ninguna cuenta** ni registrarse.
 - **No recoge datos**: no tiene analíticas ni rastreadores, y no recibo ninguna información
   de cómo la usas.
 - Los canales y los ajustes se guardan **solo en el aparato**.
+- Los programas grabados se ven con el reproductor de YouTube: mientras tanto, Google recibe
+  datos del reproductor, según su propia política de privacidad.
 
 Más detalles en la [política de privacidad](https://gabimarti.github.io/veutv/es/privacidad.html).
