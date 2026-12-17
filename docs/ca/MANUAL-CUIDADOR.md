@@ -136,7 +136,10 @@ concurs). Es configuren a **Programes gravats**, igual que els canals:
 - Pots tenir fins a **10 programes**. La llista funciona com la de canals: un toc en un
   programa per canviar-lo, fletxes per moure'l i paperera per eliminar-lo.
 - «Cercar» mostra un catàleg de programes de canals oficials de les cadenes, inclòs a
-  l'aplicació.
+  l'aplicació. El seu botó **Cercar actualitzacions** comprova si he publicat al web de VeuTV
+  una llista més nova (programes o episodis nous) i, si és així, la baixa i diu quants
+  programes nous hi ha. Només es connecta quan el prems. Si no hi ha connexió o la llista no
+  és vàlida, continua la que hi havia.
 - «Afegir» demana l'**enllaç de la llista de YouTube**: a YouTube, obre la llista de
   reproducció del programa i copia'n l'enllaç amb «Compartir». Ha de contenir «list=». Com
   als canals, tries el nom, el color i la posició.

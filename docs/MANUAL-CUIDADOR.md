@@ -134,7 +134,10 @@ un concurso). Se configuran en **Programas grabados**, igual que los canales:
 - Puedes tener hasta **10 programas**. La lista funciona como la de canales: un toque en un
   programa para cambiarlo, flechas para moverlo y papelera para eliminarlo.
 - «Buscar» muestra un catálogo de programas de canales oficiales de las cadenas, incluido en
-  la aplicación.
+  la aplicación. Su botón **Buscar actualizaciones** comprueba si he publicado en la web de
+  VeuTV una lista más nueva (programas o episodios nuevos) y, si es así, la descarga y dice
+  cuántos programas nuevos hay. Solo se conecta cuando lo pulsas. Si no hay conexión o la
+  lista no es válida, sigue la que había.
 - «Añadir» pide el **enlace de la lista de YouTube**: en YouTube, abre la lista de
   reproducción del programa y copia su enlace con «Compartir». Debe contener «list=». Como en
   los canales, eliges el nombre, el color y la posición.

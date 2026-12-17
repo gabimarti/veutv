@@ -19,13 +19,15 @@ Cada canal es un **botón grande** con su color y su nombre. Si tiene logotipo, 
 ve.
 
 <p>
-  <img src="img/tablet-canales-v.png" alt="Pantalla de canales en una tablet en vertical: cuatro botones grandes de colores (La 1, La 2, TV3 y Canal Sur) y, debajo, los botones Salir, Ayuda y Configuración." width="320">
+  <img src="img/tablet-canales-v.png" alt="Pantalla de canales en una tablet en vertical: cuatro botones grandes de colores (La 1, La 2, TV3 y Canal Sur) y, debajo, los botones Configuración, Ayuda y Salir." width="320">
   <img src="img/phone-canales-v.png" alt="La misma pantalla en un teléfono en vertical." width="186">
 </p>
 
 **Para ver un canal, tócalo una vez.** Basta con un toque.
 
-Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres botones más:
+Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres botones más.
+**Salir** está siempre en el mismo sitio: abajo a la derecha en vertical y arriba a la derecha en
+horizontal. Lo mismo pasa mientras ves un canal o un programa grabado.
 
 | Botón | Para qué sirve |
 |---|---|
@@ -34,7 +36,7 @@ Debajo de los canales (a la derecha, si el aparato está en horizontal) hay tres
 | **Configuración** | Es para quien te ayuda. Con un toque normal no hace nada. |
 
 <p>
-  <img src="img/tablet-canales-h.png" alt="Pantalla de canales en una tablet en horizontal: los cuatro canales a la izquierda y los botones Salir, Configuración y Ayuda a la derecha." width="500">
+  <img src="img/tablet-canales-h.png" alt="Pantalla de canales en una tablet en horizontal: los cuatro canales a la izquierda y, a la derecha, el botón Salir arriba y los botones Configuración y Ayuda abajo." width="500">
 </p>
 
 ## 3. Mientras ves un canal
@@ -61,7 +63,7 @@ ocultan solos al cabo de un rato (lo verás más abajo).
   está emitiendo y su horario. Después desaparece solo.
 
 **Para ver la imagen más grande, gira el aparato.** La imagen se pone en horizontal y los
-botones pasan a la derecha. Gira aunque esté activado el bloqueo de rotación.
+botones pasan a la derecha, con **Salir** arriba. Gira aunque esté activado el bloqueo de rotación.
 
 <p>
   <img src="img/tablet-reproduccion-h.png" alt="Un canal en una tablet en horizontal: la imagen ocupa casi toda la pantalla y los botones están a la derecha." width="500">

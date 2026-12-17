@@ -19,13 +19,15 @@ Cada canal és un **botó gran** amb el seu color i el seu nom. Si té logotip, 
 veu.
 
 <p>
-  <img src="../img/ca/tablet-canales-v.png" alt="Pantalla de canals en una tauleta en vertical: quatre botons grans de colors (La 1, La 2, TV3 i Canal Sur) i, a sota, els botons Sortir, Ajuda i Configuració." width="320">
+  <img src="../img/ca/tablet-canales-v.png" alt="Pantalla de canals en una tauleta en vertical: quatre botons grans de colors (La 1, La 2, TV3 i Canal Sur) i, a sota, els botons Configuració, Ajuda i Sortir." width="320">
   <img src="../img/ca/phone-canales-v.png" alt="La mateixa pantalla en un telèfon en vertical." width="186">
 </p>
 
 **Per veure un canal, toca'l una vegada.** N'hi ha prou amb un toc.
 
-A sota dels canals (a la dreta, si l'aparell està en horitzontal) hi ha tres botons més:
+A sota dels canals (a la dreta, si l'aparell està en horitzontal) hi ha tres botons més.
+**Sortir** és sempre al mateix lloc: a baix a la dreta en vertical i a dalt a la dreta en
+horitzontal. Passa el mateix mentre mires un canal o un programa gravat.
 
 | Botó | Per a què serveix |
 |---|---|
@@ -34,7 +36,7 @@ A sota dels canals (a la dreta, si l'aparell està en horitzontal) hi ha tres bo
 | **Configuració** | És per a qui t'ajuda. Amb un toc normal no fa res. |
 
 <p>
-  <img src="../img/ca/tablet-canales-h.png" alt="Pantalla de canals en una tauleta en horitzontal: els quatre canals a l'esquerra i els botons Sortir, Configuració i Ajuda a la dreta." width="500">
+  <img src="../img/ca/tablet-canales-h.png" alt="Pantalla de canals en una tauleta en horitzontal: els quatre canals a l'esquerra i, a la dreta, el botó Sortir a dalt i els botons Configuració i Ajuda a baix." width="500">
 </p>
 
 ## 3. Mentre mires un canal
@@ -61,7 +63,7 @@ sols al cap d'una estona (ho veuràs més avall).
   emetent i el seu horari. Després desapareix sol.
 
 **Per veure la imatge més gran, gira l'aparell.** La imatge es posa en horitzontal i els
-botons passen a la dreta. Gira encara que estigui activat el bloqueig de rotació.
+botons passen a la dreta, amb **Sortir** a dalt. Gira encara que estigui activat el bloqueig de rotació.
 
 <p>
   <img src="../img/ca/tablet-reproduccion-h.png" alt="Un canal en una tauleta en horitzontal: la imatge ocupa gairebé tota la pantalla i els botons són a la dreta." width="500">
