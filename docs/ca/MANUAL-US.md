@@ -76,7 +76,7 @@ tres línies** (vermell, a dalt a la dreta, si no s'ha canviat). **Toca'l i els 
 a aparèixer.** Si no toques res, es tornen a amagar al cap del mateix temps.
 
 <p>
-  <img src="../img/ca/tablet-ampliada-h.png" alt="La imatge ampliada en una tauleta en horitzontal: ocupa tota la pantalla i només queda, a dalt a l'esquerra, un botó rodó vermell amb una M." width="500">
+  <img src="../img/ca/tablet-ampliada-h.png" alt="La imatge ampliada en una tauleta en horitzontal: ocupa tota la pantalla i només queda, a dalt a la dreta, un botó quadrat vermell amb tres línies." width="500">
 </p>
 
 Si has tret el so, en una cantonada de la imatge es veu un **altaveu ratllat**. Per tornar

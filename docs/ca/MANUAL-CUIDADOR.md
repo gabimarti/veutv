@@ -25,7 +25,7 @@ La pregunta no és una contrasenya: només evita que s'hi entri per accident.
 
 <p>
   <img src="../img/ca/tablet-confirmacion-v.png" alt="Pregunta per entrar a la configuració: «Per entrar a la configuració, premi el número N», amb tres botons de colors amb números i el botó Tornar." width="320">
-  <img src="../img/ca/tablet-configuracion-v.png" alt="Configuració: el botó Tornar als canals i els botons Canals, Funcionament, Idioma i catàleg i Quant a." width="320">
+  <img src="../img/ca/tablet-configuracion-v.png" alt="Configuració: el botó Tornar als canals i els botons Canals, Programes gravats, Funcionament, Idioma i catàleg i Quant a." width="320">
   <img src="../img/ca/tablet-acerca-v.png" alt="Quant a: la versió i el número de compilació, una frase sobre VeuTV, l'autor, el contacte i els botons Escriure un correu, Pàgina de l'autor i Convida'm a un cafè a Ko-fi." width="320">
 </p>
 

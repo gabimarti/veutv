@@ -23,7 +23,7 @@ La pregunta no es una contraseña: solo evita que se entre por accidente.
 
 <p>
   <img src="img/tablet-confirmacion-v.png" alt="Pregunta para entrar en la configuración: «Para entrar en la configuración, pulse el número N», con tres botones de colores con números y el botón Volver." width="320">
-  <img src="img/tablet-configuracion-v.png" alt="Configuración: el botón Volver a los canales y los botones Canales, Funcionamiento, Idioma y catálogo y Acerca de." width="320">
+  <img src="img/tablet-configuracion-v.png" alt="Configuración: el botón Volver a los canales y los botones Canales, Programas grabados, Funcionamiento, Idioma y catálogo y Acerca de." width="320">
   <img src="img/tablet-acerca-v.png" alt="Acerca de: la versión y el número de compilación, una frase sobre VeuTV, el autor, el contacto y los botones Escribir un correo, Página del autor e Invítame a un café en Ko-fi." width="320">
 </p>
 

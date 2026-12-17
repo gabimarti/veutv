@@ -76,7 +76,7 @@ tres líneas** (rojo, arriba a la derecha, si no se ha cambiado). **Tócalo y lo
 vuelven a aparecer.** Si no tocas nada, se vuelven a ocultar al cabo del mismo tiempo.
 
 <p>
-  <img src="img/tablet-ampliada-h.png" alt="La imagen ampliada en una tablet en horizontal: ocupa toda la pantalla y solo queda, arriba a la izquierda, un botón redondo rojo con una M." width="500">
+  <img src="img/tablet-ampliada-h.png" alt="La imagen ampliada en una tablet en horizontal: ocupa toda la pantalla y solo queda, arriba a la derecha, un botón cuadrado rojo con tres líneas." width="500">
 </p>
 
 Si has quitado el sonido, en una esquina de la imagen se ve un **altavoz tachado**. Para
