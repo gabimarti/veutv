@@ -236,8 +236,10 @@ El [manual de uso](MANUAL-USO.md) lo explica con capturas y puedes imprimirlo. E
 - **Sin cuenta:** no hace falta registrarse ni iniciar sesión.
 - **Sin recoger datos:** no tiene analíticas, rastreadores ni informes automáticos de
   errores. No recibo ninguna información de cómo se usa.
-- **Todo en el aparato:** los canales, los ajustes y la copia del catálogo se guardan solo en
-  el dispositivo, y se borran al desinstalar la aplicación.
+- **Sin servidores propios:** los canales, los ajustes y la copia del catálogo se guardan en el
+  dispositivo, y se borran de él al desinstalar la aplicación. Si tienes activada la copia de
+  seguridad de Android, Google puede guardar una copia en tu cuenta para recuperarlos en otro
+  dispositivo. Puedes desactivarla en los ajustes de Android.
 - **Solo el permiso de internet:** no accede a la ubicación, los contactos, la cámara, el
   micrófono ni los archivos.
 - Solo se conecta a los servidores de las emisiones y de los logotipos configurados, a

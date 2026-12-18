@@ -165,7 +165,8 @@ els temps a la configuració.
 - **No cal cap compte** ni registrar-se.
 - **No recull dades**: no té analítiques ni rastrejadors, i no rebo cap informació de com la
   fas servir.
-- Els canals i els ajustos es desen **només a l'aparell**.
+- Els canals i els ajustos es desen **al teu aparell**, no en servidors meus. Si tens activada
+  la còpia de seguretat d'Android, Google en pot desar una còpia al teu compte.
 - Els programes gravats es veuen amb el reproductor de YouTube: mentrestant, Google rep dades
   del reproductor, segons la seva pròpia política de privadesa.
 

@@ -165,7 +165,8 @@ cambiar los tiempos en la configuración.
 - **No hace falta ninguna cuenta** ni registrarse.
 - **No recoge datos**: no tiene analíticas ni rastreadores, y no recibo ninguna información
   de cómo la usas.
-- Los canales y los ajustes se guardan **solo en el aparato**.
+- Los canales y los ajustes se guardan **en tu aparato**, no en servidores míos. Si tienes
+  activada la copia de seguridad de Android, Google puede guardar una copia en tu cuenta.
 - Los programas grabados se ven con el reproductor de YouTube: mientras tanto, Google recibe
   datos del reproductor, según su propia política de privacidad.
 

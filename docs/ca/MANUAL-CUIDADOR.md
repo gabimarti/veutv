@@ -239,8 +239,10 @@ El [manual d'ús](MANUAL-US.md) ho explica amb captures i el pots imprimir. En r
 - **Sense compte:** no cal registrar-se ni iniciar sessió.
 - **Sense recollir dades:** no té analítiques, rastrejadors ni informes automàtics d'errors.
   No rebo cap informació de com es fa servir.
-- **Tot a l'aparell:** els canals, els ajustos i la còpia del catàleg es desen només al
-  dispositiu, i s'esborren en desinstal·lar l'aplicació.
+- **Sense servidors propis:** els canals, els ajustos i la còpia del catàleg es desen al
+  dispositiu, i se n'esborren en desinstal·lar l'aplicació. Si tens activada la còpia de
+  seguretat d'Android, Google en pot desar una còpia al teu compte per recuperar-los en un altre
+  dispositiu. La pots desactivar als ajustos d'Android.
 - **Només el permís d'internet:** no accedeix a la ubicació, els contactes, la càmera, el
   micròfon ni els fitxers.
 - Només es connecta als servidors de les emissions i dels logotips configurats, a
